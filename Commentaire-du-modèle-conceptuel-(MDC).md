@@ -1,1 +1,60 @@
-Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/blob/main/MDC/MDC.drawio). Les objets sont ordonnés selon leur typologie, c'est à dire si ce sont des persistent item ou des temporal entity (cette différence est exprimée par les couleurs utilisées sur le fichier du MDC: les persistent item en vert et les temporal entity en rose). Ensuite, les relations entre les objets sont explicitées.
+Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/blob/main/MDC/MDC.drawio). Les objets sont ordonnés selon leur typologie, c'est à dire si ce sont des _persistent item_, en vert dans le fichier ou des _temporal entity_ en rose dans le fichier.
+# **Persistent item**
+## Manifestation
+Rassemblement, défilé de personnes, organisé, en un lieu donné, sur la voie publique, ayant un caractère revendicatif ou symbolique.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, date, nombre de personne_.
+## Type de manifestation
+Détermine la typologie de la manifestation (meeting, manifestation de rue).
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, définition_.
+## Cause
+Élément pour lequel la manifestation a été organisée et ou qui déclenche la manifestation.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, définition_.
+## Moyen d'action
+Moyen utilisé pour exprimer la revendication (slogan, pancarte, destruction de matériel,...)
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, définition_.
+## Type de moyen d'action
+Détermine la typologie de l'action (violente, non-violente).
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, définition_.
+## Personne
+Les individus de l'espèce humaine.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, prénom, genre_.
+## Métier
+Une profession caractérisée par une spécificité exigeant un apprentissage, de l'expérience.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, définition_.
+## Organisation ou association politique
+Un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _nom, année de création, définition_.
+## Rôle
+La fonction remplie par quelqu'un dans une organisation ou association politique.
+### Propriétés
+La propriété de cet objet est la suivante: _nom_.
+## Lieu
+Portion déterminée de l'espace
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _ville, NPA, rue, latitude, longitude_.
+## Source
+Désigne la source qui donne l'information sur la manifestation.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _cote, titre, date, type_.
+
+
+# **Temporal entity**
+Ces objets ont comme propriétés de marquer une relation dans le temps. Ils ont donc tous comme propriétés: année de début et/ou année de fin.
+## Naissance
+Commencement de la vie indépendante pour un être vivant, au sortir de l'organisme maternel.
+## Poursuite
+C'est le fait d'avoir exercé tel ou tel métier.
+## Formation professionnelle
+Le processus par lequel, on apprend les connaissances nécessaires à l'exercice d'une activité.
+## Membre
+C'est le fait d'être membre de telle organisation ou association politique lors d'une durée déterminée.
+## Activité
+La participation d'une manière active à une lutte pour une cause.
