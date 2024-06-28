@@ -1,1 +1,1 @@
-sd
+Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel (MDC)](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Mod%C3%A8le%20conceptuel/MDC.drawio). Les objets sont ordonnés selon leur typologie, c'est à dire si ce sont des persistent item ou des temporal entity (cette différence est exprimée par les couleurs utilisées sur le fichier du MDC: les persistent item en vert et les temporal entity en rose). Ensuite, les relations entre les objets sont explicitées.
