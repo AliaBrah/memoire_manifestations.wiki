@@ -47,14 +47,20 @@ Les propriétés de cet objet sont les suivantes: _cote, titre, date, type_.
 
 
 # **Temporal entity**
-Ces objets ont comme propriétés de marquer une relation dans le temps. Ils ont donc tous comme propriétés: année de début et/ou année de fin.
+Ces objets ont comme propriété de marquer une relation dans le temps.
 ## Naissance
 Commencement de la vie indépendante pour un être vivant, au sortir de l'organisme maternel.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _date_.
 ## Poursuite
 C'est le fait d'avoir exercé tel ou tel métier.
-## Formation professionnelle
-Le processus par lequel, on apprend les connaissances nécessaires à l'exercice d'une activité.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _année de début_.
+## Déroulement
+Ceci désigne le déroulement de la manifestation.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _heure de début, heure de fin_.
 ## Membre
 C'est le fait d'être membre de telle organisation ou association politique lors d'une durée déterminée.
-## Activité
-La participation d'une manière active à une lutte pour une cause.
+### Propriétés
+Les propriétés de cet objet sont les suivantes: _année de début, année de fin_.
