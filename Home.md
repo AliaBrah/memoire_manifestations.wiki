@@ -9,6 +9,6 @@
 * Catalogue des informations
 
 ### Création de la base de données
-* Commentaires du Modèle conceptuel (MDC)
+* [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
 * Modèle logique ou relationnel
 
