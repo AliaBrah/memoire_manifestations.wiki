@@ -1,1 +1,17 @@
 Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/Base_donnee/cycle_manifestation.db) que nous avons créé. Chaque puce indique une table dans la base de données et les relations qu'il y a entre les tables. Cette conceptualisation est ordonnée selon l'ordre alphabétique.
+
+* cause (_pk_cause_, nom, définition, type)
+* évènement (_fk_évènement_, nom, date, heure_début, heure_fin, type, nombre_personnes, **fk_évènement_lié**, **fk_lieu_début**, **fk_lieu_fin**)
+* liaison_source_évènement (**fk_source**, **fk_évènement**)
+* liaison_cause_évènement (**fk_cause**, **fk_évènement**)
+* liaison_moyen_évènement (**fk_évènement**, **fk_moyen_action**)
+* liaison_org_organisation_évènement (**fk_organisation**, **fk_évènement**)
+* liaison_pres_organisation_évènement (**fk_organisation**, **fk_évènement**)
+* lieu (_pk_lieu_, nom, ville, NPA, rue, latitude, longitude)
+* membre (_pk_membre_, année_début, année_fin(?), **fk_rôle**, **fk_organisation**, **fk_personne**)
+* moyen_action (_pk_moyen_action_, nom, définition, type)
+* organisation_association (_pk_organisation_, nom, définition, année_création(?))
+* participation (_pk_participation_, **fk_évènement**, **fk_personne**)
+* personne (_pk_personne_, prénom, nom, genre, métier, âge)
+* rôle (_pk_rôle_, nom)
+* source (_pk_source_, cote, titre, date, type)
