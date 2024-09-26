@@ -10,5 +10,5 @@
 
 ### Création de la base de données
 * [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
-* Modèle logique ou relationnel
+* [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
 
