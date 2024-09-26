@@ -1,0 +1,1 @@
+Cette page a pour but de conceptualiser explicitement la [base de données]  que nous avons créé. Chaque puce indique une table dans la base de données et les relations qu'il y a entre les tables. Cette conceptualisation est ordonnée selon l'ordre alphabétique.
