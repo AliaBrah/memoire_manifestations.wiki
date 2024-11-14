@@ -42,5 +42,3 @@ Cette _temporal entity_ a comme but de lier les évènements et les personnes, a
 C'est le fait d'être membre de telle organisation ou association politique lors d'une durée déterminée.
 ### Propriétés
 Les propriétés de cet objet sont les suivantes: _année de début, année de fin_.
-
-aaa
