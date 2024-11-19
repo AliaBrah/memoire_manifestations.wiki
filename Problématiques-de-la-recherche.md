@@ -15,7 +15,7 @@ Cette page a comme but de lister les questionnements et les problématiques qui 
 Comment le cycle de manifestations en solidarité avec les ouvrier.ère.s de l'usine Lip en 1973 révèle-t-il les enjeux de la gauche en Suisse, et comment ces manifestations s'inscrivent-elles dans une dynamique plus large de contestation sociale post-Mai 68 ?
 Questions sous-jacentes :
 **Contexte historique** :
-* Pourquoi le mouvement des ouvrier.ère.s de Lip a-t-il trouvé une résonnance en Suisse ?
+* Pourquoi le mouvement des ouvrier.ère.s de Lip a-t-il trouvé une résonance en Suisse ?
 **Tensions au sein de la gauche helvétique** :
 * Quelles tensions spécifiques existent entre les différents courants de gauche ? Comment se manifestent-elles dans l'organisation des manifestations ?
 **Chronologie et évolution** :
