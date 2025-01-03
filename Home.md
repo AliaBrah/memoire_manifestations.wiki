@@ -28,6 +28,7 @@ Comment le paysage du répertoire d’action évolue-t-il de mai à octobre ? Y 
 
 Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mouvements sociaux en Suisse et en Europe durant cette période ?
 
+# Base de données créée pour le travail de Master
 ## Système d'information
 ### Phase exploratoire
 * [Problématiques et questions de recherche](https://github.com/AliaBrah/memoire_manifestations/wiki/Problématiques-de-la-recherche)
