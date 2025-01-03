@@ -7,6 +7,7 @@ Le script python qui regroupe les deux visualisations de données produites pour
 
 ## Figure 1: Création d'un diagramme à barres
 Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
+
     import pandas as pd
     import matplotlib.pyplot as plt
     import seaborn as sns
