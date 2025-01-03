@@ -1,4 +1,5 @@
 Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/blob/main/MDC/MDC.drawio). Les objets sont ordonnés selon leur typologie, c'est à dire si ce sont des _persistent item_, en vert dans le fichier ou des _temporal entity_ en rose dans le fichier.
+
 # **Persistent item**
 ## Cause
 Élément pour lequel la manifestation a été organisée et ou qui déclenche la manifestation.
