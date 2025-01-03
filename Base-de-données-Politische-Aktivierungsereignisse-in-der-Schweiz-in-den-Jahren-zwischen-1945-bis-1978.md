@@ -20,7 +20,7 @@ Nous avons décidé de choisir ces modalités, car les évènements sur la voie 
 
 ## Création d'une nouvelle table de correspondance et nettoyage
 Après avoir sélectionné les modalités qui nous intéressent nous avons créé une table avec celles-ci, que nous avons lié à la table de la base de données principale. grâce à cela, nous avons créé une View qui regroupe d'occurrences des modalités sélectionnés par année et qui calcul le pourcentage de la proportion d'un type d'évènements lors d'une année. Cette dernière variable n'a pour finir pas été utilisée lors de la phase de visualisation.
-### requête SQL pour créer la View "analyse_distribution_eve"
+### Requête SQL pour créer la View "analyse_distribution_eve"
 
     -- analyse_distribution_eve source
 
@@ -54,6 +54,7 @@ Après avoir sélectionné les modalités qui nous intéressent nous avons cré�
     ORDER BY
      i.ajahr, 
      t.nom_forme_action;
+De cette View nous avons exporté les données en fichier CSV, qui sont utilisés pour pour créer les deux visualisations ci-dessous.
 
 # Visualisation des données
 Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouvé ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
