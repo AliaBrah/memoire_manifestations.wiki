@@ -1,7 +1,9 @@
 # Travail de Master en histoire contemporaine Université de Neuchâtel automne 2024-2025 
 Ces pages Github on comme but d'être le support de la conceptualisation et du développement de la création et de l'utilisation de différentes bases de données sur lesquelles s'appuie l'analyse du travail de Master écrit par Alia Brahmi et codirigé par Mme Kristina Schulz professeure ordinaire à l'Université de Neuchâtel spécialiste en histoire contemporaine et M. Francesco Beretta chargé d'enseignement à l'Université de Neuchâtel et spécialiste d’histoire de l’inquisition romaine et d’histoire des sciences à l’époque moderne.
 
+Dans le cadre de ce travail j'ai créé une base de données contenant les informations sur l'objet de la recherche. Le développement des questionnements et de la conceptualisation de cette base sont décrits ci-dessous. De plus, j'ai utilisé deux autres bases de données déjà disponible d'études menées sur les évènements de protestation politiques en Suisse. À elles deux elles couvrent la période allant de 1945 à 2011, ce qui permet d'inscrire mon sujet d'étude dans une perspective macrohistorique.
 
+# But du projet de recherche
 
 * [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/CSV/poldem-protest_6.csv) venant du site de The Observatory for Political Conflict and Democracy ([PolDem](https://poldem.eui.eu/the-observatory/)).
 
