@@ -4,9 +4,9 @@ Ces pages Github on comme but d'être le support de la conceptualisation et du d
 Dans le cadre de ce travail j'ai créé une base de données contenant les informations sur l'objet de la recherche. Le développement des questionnements et de la conceptualisation de cette base sont décrits ci-dessous. De plus, j'ai utilisé deux autres bases de données déjà disponibles provenants d'études menées sur les évènements de protestation politique en Suisse. À elles deux elles couvrent la période allant de 1945 à 2011, ce qui permet d'inscrire mon sujet d'étude dans une perspective macrohistorique. La manière dont ces deux bases ont été utilisées est détaillée ci-dessous.
 
 # But du projet de recherche
+Ce travail de Master a comme but d'analyser au plus près des évènements un cycle de manifestations se déroulant en Suisse entre mai 1973 et octobre 1973. Les évènements qui composent le cycle ont comme but d'exprimer la solidarité à la grève des ouvrier.ère.s sur horlogerie  de l'usine Lip à Besançon.
 
-* [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/CSV/poldem-protest_6.csv) venant du site de The Observatory for Political Conflict and Democracy ([PolDem](https://poldem.eui.eu/the-observatory/)).
-
+# Problématique et questions de recherche
 
 ## Système d'information
 ### Phase exploratoire
@@ -15,4 +15,7 @@ Dans le cadre de ce travail j'ai créé une base de données contenant les infor
 ### Création de la base de données
 * [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
 * [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
+
+
+* [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/CSV/poldem-protest_6.csv) venant du site de The Observatory for Political Conflict and Democracy ([PolDem](https://poldem.eui.eu/the-observatory/)).
 
