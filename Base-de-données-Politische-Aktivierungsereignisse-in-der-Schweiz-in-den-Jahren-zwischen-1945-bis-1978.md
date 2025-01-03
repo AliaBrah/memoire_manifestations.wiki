@@ -58,7 +58,7 @@ Après avoir sélectionné les modalités qui nous intéressent nous avons cré�
 Nous avons exporté cette View en [fichiers CSV](https://github.com/AliaBrah/memoire_manifestations/tree/main/analyse_base_45_78/CSV), qui sont utilisés pour créer les deux visualisations ci-dessous.
 
 # Visualisation des données
-Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouvé ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Python/script_base_45_78.ipynb). Tous les codes python ont été réalisés grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un diagramme à barres
 Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
