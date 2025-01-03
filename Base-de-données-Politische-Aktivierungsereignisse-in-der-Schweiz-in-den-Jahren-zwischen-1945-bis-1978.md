@@ -7,7 +7,10 @@ Le script python qui regroupe les deux visualisations de données produites pour
 
 ## Figure 1: Création d'un diagramme à barres
 Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
-    
+    import pandas as pd
+    import matplotlib.pyplot as plt
+    import seaborn as sns
+    df = pd.read_csv('CSV/analyse_distribution_ev.csv')
     # Créer une colonne 'tranche_5_ans' pour regrouper les années par tranches de 5 ans
     df['tranche_5_ans'] = pd.cut(df['ajahr'], bins=range(45, 81, 5), right=False, labels=['1945-1950', '1951-1955', '1956-1960', '1961-1965', '1966-1970', '1971-1975', '1976-1980'])
 
