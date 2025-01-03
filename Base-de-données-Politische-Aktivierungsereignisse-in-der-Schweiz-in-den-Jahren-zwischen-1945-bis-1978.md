@@ -101,6 +101,7 @@ Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
     plt.show()
 
 ### résultat du code
+![Diagramme à barres distributions des évènements par tranche de 5 ans de 1945 à 1978](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Visualisation/distribution_evenements_45_78.png)
 
 ## Figure 2: Création graphique linéaire
 
