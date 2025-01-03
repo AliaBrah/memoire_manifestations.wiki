@@ -105,6 +105,9 @@ Cette visualisation de données permet d'inscrire le cycle de manifestations que
 ![Diagramme à barres distributions des évènements par tranche de 5 ans de 1945 à 1978](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Visualisation/distribution_evenements_45_78.png)
 
 ## Figure 2: Création graphique linéaire
+Ce graphique linéaire à pour but de visualiser l'évolution entre 1967 et 1978 le nombre de grèves et de manifestations sur la voie publique.Nous avons décidé de prendre cette décennie, pour montrer l'influence de Mai 68 sur les manifestations de rue et le retour des grèves dans l'usine à partir de 1970.
+
+Nous avons regroupé tous les évènements politiques sur la voie publique ensemble pour faire une catégorie "évènements sur la voie publique". C'est-à-dire que les modalités : démonstration publique (aucune info sur l'autorisation), démonstration publique (autorisée), démonstration publique (non-autorisée) et manifestation de rue sont regroupées. Nous avons effectué le même regroupement pour les grèves: Grève classique (moins d'un jour) et Grève classique (plus d'un jour et travailleurs contre patronat) sont réunies sous la catégorie "Grèves".
 
     import pandas as pd
     import matplotlib.pyplot as plt
