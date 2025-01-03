@@ -54,7 +54,8 @@ Après avoir sélectionné les modalités qui nous intéressent nous avons cré�
     ORDER BY
      i.ajahr, 
      t.nom_forme_action;
-De cette View nous avons exporté les données en fichier CSV, qui sont utilisés pour pour créer les deux visualisations ci-dessous.
+
+Nous avons exporté cette View en fichiers CSV, qui sont utilisés pour créer les deux visualisations ci-dessous.
 
 # Visualisation des données
 Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouvé ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
