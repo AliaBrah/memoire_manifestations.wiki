@@ -122,7 +122,7 @@ Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
     summary = filtered_df.groupby('ajahr').apply(lambda x: pd.Series({
     'Evenements_publique': x.loc[x['fk_forme'].isin(group1), 'nombre_evenements'].sum(),
     'Greves': x.loc[x['fk_forme'].isin(group2), 'nombre_evenements'].sum()
-})).reset_index()
+    })).reset_index()
 
     # Créer le graphique
     plt.figure(figsize=(10, 6))  # Taille du graphique
