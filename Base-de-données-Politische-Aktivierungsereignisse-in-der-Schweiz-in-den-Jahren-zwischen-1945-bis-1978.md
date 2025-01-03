@@ -16,7 +16,7 @@ Comme la base de données possède une grande quantité d'informations, notammen
 
 Ces modalités reprennent exactement celle de la base de données, les noms des formes d'actions ont juste été traduite de l'allemand au français.
 
-Nous avons décidé de choisir ces modalités qui, car les évènements sur la voie publique répondent à la même catégorie que les évènements du cycle de manifestations qui est l'objet de la recherche. Nous avons aussi sélectionné les grèves, comme notre analyse concerne l'histoire ouvrière et est particulièrement liée aux vagues de grèves. De plus, nous avons décidé de prendre le Sit-in, comme c'est une action qui se déroule dans l'espace public.
+Nous avons décidé de choisir ces modalités, car les évènements sur la voie publique répondent à la même catégorie que les évènements composants l'objet principal de la recherche. Nous avons aussi sélectionné les grèves, comme notre analyse concerne l'histoire ouvrière et est particulièrement liée aux vagues de grèves. De plus, nous avons décidé de prendre le Sit-in, comme c'est une action qui se déroule dans l'espace public.
 
 ## Création d'une nouvelle table de correspondance et nettoyage
 Après avoir sélectionné les modalités qui nous intéressent nous avons créé une table avec celles-ci, que nous avons lié à la table de la base de données principale. grâce à cela, nous avons créé une View qui regroupe d'occurrences des modalités sélectionnés par année et qui calcul le pourcentage de la proportion d'un type d'évènements lors d'une année. Cette dernière variable n'a pour finir pas été utilisée lors de la phase de visualisation.
