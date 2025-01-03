@@ -43,6 +43,10 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 * analyse de réseaux
 * représentation spatiale
 
+# Base de données Politische Aktivierungsereignisse in der Schweiz in den Jahren zwischen 1945 bis 1978
+Cette base de données publiée en 1997 est le résultat d'une recherche dirigée par Hanspeter Kriesi pour l'institut de sociologie de l'Université de Zürich. Elle a été développée dans le cadre de la recherche "Der aktive Bürger I", qui s'est intéressée aux activités politiques des citoyen.ne.s suisses entre 1945 et 1978. Par activités politiques, il est compris les actions conventionnelles, comme les initiatives, les pétitions,... et aussi les actions non-conventionnelles, comme les manifestations de rues, les boycotts...Cette base de données contient 6211 cas détaillés par 394 variables. Ces données ont été récoltées grâce à une analyse des sources médiatiques, c'est-à-dire la presse et des informations provenant de sources archivistiques. La méthode de récolte et de codage est détaillée dans deux formulaires qui listent les catégories créées pour rendre compte de chaque évènement dans la base de données.
+* [Nettoyage et visualisation des données]
+
 # Base de données Protest events in 6 countries
 Cette base de données a été créée par The Observatory for Political Conflict and Democracy ([PolDem](https://poldem.eui.eu/the-observatory/)). Cet observatoire est une platforme qui produit et héberge différentes données sur des évènements politiques, des campagnes électorales et tout sortes de contestations politiques concernant plusieurs pays européens.
 
