@@ -29,9 +29,16 @@ Comment le paysage du répertoire d’action évolue-t-il de mai à octobre ? Y 
 Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mouvements sociaux en Suisse et en Europe durant cette période ?
 
 # Base de données créée pour le travail de Master
-## Système d'information
-### Phase exploratoire
+
+## Phase exploratoire
 * [Problématiques et questions de recherche](https://github.com/AliaBrah/memoire_manifestations/wiki/Problématiques-de-la-recherche)
+
+## Création de la base de données
+* [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
+* [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
+
+## Visualisation et analyse de la base de données
+
 
 ### Création de la base de données
 * [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
