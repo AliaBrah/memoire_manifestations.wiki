@@ -1,7 +1,7 @@
 Cette page a comme but de détaillé les étapes de nettoyage des données et de la création des visualisations de données utilisées pour notre analyse.
 
 # Nettoyage des données
-Le nettoyage des données s'est fait grâce à l'importation des données dans une nouvelle base, afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
+Le nettoyage des données s'est fait grâce à l'importation des données dans une [nouvelle base](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Base_donnees/base_45_78.db), afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
 
 Comme la base de données possède une grande quantité d'informations, notamment 394 variables, nous nous sommes intéressés à la forme qu'ont pris les diverses activités politiques. La variable "form1" possède 92 modalités. Nous en avons sélectionnées 8. Ces dernières sont les suivantes:
 
@@ -55,7 +55,7 @@ Après avoir sélectionné les modalités qui nous intéressent nous avons cré�
      i.ajahr, 
      t.nom_forme_action;
 
-Nous avons exporté cette View en fichiers CSV, qui sont utilisés pour créer les deux visualisations ci-dessous.
+Nous avons exporté cette View en [fichiers CSV](https://github.com/AliaBrah/memoire_manifestations/tree/main/analyse_base_45_78/CSV), qui sont utilisés pour créer les deux visualisations ci-dessous.
 
 # Visualisation des données
 Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouvé ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
