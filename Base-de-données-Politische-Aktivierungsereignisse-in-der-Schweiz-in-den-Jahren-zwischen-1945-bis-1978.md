@@ -1,7 +1,7 @@
 Cette page a comme but de détaillé les étapes de nettoyage des données et de la création des visualisations de données utilisées pour notre analyse.
 
 # Nettoyage des données
-Le nettoyage des données a s'est fait grâce à l'importation des données dans une nouvelle base, afin de pouvoir les travailler et les nettoyer grâce à des requête SQL sur DBeaver.
+Le nettoyage des données s'est fait grâce à l'importation des données dans une nouvelle base, afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
 
 Comme la base de données possède une grande quantité d'informations, notamment 394 variables, nous nous sommes intéressés à la forme qu'ont pris les diverses activités politiques. La variable "form1" possède 92 modalités. Nous en avons sélectionnées 8. Ces dernières sont les suivantes:
 
