@@ -3,7 +3,7 @@ Cette page a comme but de détaillé les étapes de nettoyage des données et de
 # Nettoyage des données
 
 # Visualisation des données
-Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouvé ici.
+Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouvé ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un diagramme à barres
 Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
