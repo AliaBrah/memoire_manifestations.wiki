@@ -12,7 +12,7 @@ Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
     df['tranche_5_ans'] = pd.cut(df['ajahr'], bins=range(45, 81, 5), right=False, labels=['1945-1950', '1951-1955', '1956-1960', '1961-1965', '1966-1970', '1971-1975', '1976-1980'])
 
     # Créer une table pivotée avec les types d'événements en colonnes et les tranches de 5 ans en indices
-   df_pivot = df.pivot_table(index='tranche_5_ans', columns='nom_forme_action', values='nombre_evenements', aggfunc='sum', observed=False)
+    df_pivot = df.pivot_table(index='tranche_5_ans', columns='nom_forme_action', values='nombre_evenements', aggfunc='sum', observed=False)
 
     # Créer un graphique en barres empilées
     ax = df_pivot.plot(kind='bar', stacked=True, figsize=(16, 8), colormap='Set2')
