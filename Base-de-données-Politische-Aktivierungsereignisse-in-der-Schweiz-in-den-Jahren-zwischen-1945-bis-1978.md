@@ -44,3 +44,5 @@ Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
     # Afficher le graphique
     plt.tight_layout()
     plt.show()
+
+### résultat du code
