@@ -1,6 +1,59 @@
 Cette page a comme but de détaillé les étapes de nettoyage des données et de la création des visualisations de données utilisées pour notre analyse.
 
 # Nettoyage des données
+Le nettoyage des données a s'est fait grâce à l'importation des données dans une nouvelle base, afin de pouvoir les travailler et les nettoyer grâce à des requête SQL sur DBeaver.
+
+Comme la base de données possède une grande quantité d'informations, notamment 394 variables, nous nous sommes intéressés à la forme qu'ont pris les diverses activités politiques. La variable "form1" possède 92 modalités. Nous en avons sélectionnées 8. Ces dernières sont les suivantes:
+
+* clé primaire de la forme : 21, nom de la forme: Démonstration publique (autorisée)
+* clé primaire de la forme : 22, nom de la forme: Démonstration publique (non-autorisée)
+* clé primaire de la forme : 23, nom de la forme: Démonstration publique (aucune info sur l'autorisation)
+* clé primaire de la forme : 24, nom de la forme: Manifestation de rue
+* clé primaire de la forme : 25, nom de la forme: Meeting
+* clé primaire de la forme : 32, nom de la forme: Grève classique (plus d'un jour et travailleurs contre patronat)
+* clé primaire de la forme : 33, nom de la forme: Grève classique (moins d'un jour)
+* clé primaire de la forme : 50, nom de la forme: Sit-in
+
+Ces modalités reprennent exactement celle de la base de données, les noms des formes d'actions ont juste été traduite de l'allemand au français.
+
+Nous avons décidé de choisir ces modalités qui, car les évènements sur la voie publique répondent à la même catégorie que les évènements du cycle de manifestations qui est l'objet de la recherche. Nous avons aussi sélectionné les grèves, comme notre analyse concerne l'histoire ouvrière et est particulièrement liée aux vagues de grèves. De plus, nous avons décidé de prendre le Sit-in, comme c'est une action qui se déroule dans l'espace public.
+
+## Création d'une nouvelle table de correspondance et nettoyage
+Après avoir sélectionné les modalités qui nous intéressent nous avons créé une table avec celles-ci, que nous avons lié à la table de la base de données principale. grâce à cela, nous avons créé une View qui regroupe d'occurrences des modalités sélectionnés par année et qui calcul le pourcentage de la proportion d'un type d'évènements lors d'une année. Cette dernière variable n'a pour finir pas été utilisée lors de la phase de visualisation.
+### requête SQL pour créer la View "analyse_distribution_eve"
+
+    -- analyse_distribution_eve source
+
+    CREATE VIEW analyse_distribution_eve
+    AS
+    WITH total_evenements AS (
+     SELECT
+        i.ajahr,                  -- On utilise ici i.ajahr pour l'année
+        COUNT(*) AS total
+     FROM
+        Import_45_78 i 
+     GROUP BY
+        i.ajahr
+    )
+    SELECT
+     i.ajahr,                                      -- Année
+     t.fk_forme ,
+     t.nom_forme_action,                           -- Type d'événement (nom_forme_action)
+     COUNT(*) AS nombre_evenements,                 -- Nombre d'événements par type et année
+     ROUND(COUNT(*) * 100.0 / te.total, 2) AS pourcentage_evenements  -- Calcul du pourcentage
+    FROM
+     Import_45_78 i
+    JOIN
+     table_forme_action t ON i.form1 = t.fk_forme  -- Jointure avec table_forme_action pour les types d'événements
+    JOIN
+     total_evenements te ON i.ajahr = te.ajahr      -- Jointure avec la CTE total_evenements pour obtenir le total des événements par année
+    GROUP BY
+     i.ajahr, 
+     t.nom_forme_action, 
+     te.total
+    ORDER BY
+     i.ajahr, 
+     t.nom_forme_action;
 
 # Visualisation des données
 Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouvé ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
