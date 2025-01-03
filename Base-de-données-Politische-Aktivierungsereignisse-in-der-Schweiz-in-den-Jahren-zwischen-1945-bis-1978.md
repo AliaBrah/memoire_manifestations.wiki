@@ -144,3 +144,4 @@ Cette visualisation de données permet d'inscrire le cycle de manifestations que
     plt.show()
 
 ### résultat du code
+![graphique linéaire](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Visualisation/distribution_evenements_67_78.png)
