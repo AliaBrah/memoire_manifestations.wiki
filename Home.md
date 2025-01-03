@@ -38,6 +38,10 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 * [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
 
 ## Visualisation et analyse des données
+* distribution des évènements dans le temps
+* évolution des moyens d'actions
+* analyse de réseaux
+* représentation spatiale
 
 # Base de donnée POLDEM
 * [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/CSV/poldem-protest_6.csv) venant du site de The Observatory for Political Conflict and Democracy ([PolDem](https://poldem.eui.eu/the-observatory/)).
