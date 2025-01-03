@@ -101,6 +101,7 @@ Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
     plt.show()
 
 ### résultat du code
+Cette visualisation de données permet d'inscrire le cycle de manifestations que nous étudions dans une perspective macrohostorique. C'est-à-dire que nous pouvons souligner qu'il y a une vague de contestations lors de la fin de la Seconde Guerre mondiale. Les manifestations de rue et les grèves cessent lors des Trente Glorieuses, période de haute conjoncture. Dès 1970, il y a de nouveau une vague de contestations politiques et donc le cycle de manifestations en solidarité à la grève ouvrière à Besançon fait partie d'une vague plus grande d'évènements.
 ![Diagramme à barres distributions des évènements par tranche de 5 ans de 1945 à 1978](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Visualisation/distribution_evenements_45_78.png)
 
 ## Figure 2: Création graphique linéaire
