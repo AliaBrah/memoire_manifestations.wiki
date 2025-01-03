@@ -1,4 +1,4 @@
-Cette page a comme but de détaillé les étapes de nettoyage des données et de la création des visualisations de données utilisées pour notre analyse.
+Cette page a comme but de détailler les étapes de nettoyage des données et de la création des visualisations de données utilisées pour notre analyse.
 
 # Nettoyage des données
 Le nettoyage des données s'est fait grâce à l'importation des données dans une [nouvelle base](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Base_donnees/base_45_78.db), afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
