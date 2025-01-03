@@ -9,18 +9,21 @@ Ce travail de Master a comme but d'analyser au plus près des évènements un cy
 # Problématique générale
 
 Comment le cycle de manifestations en solidarité avec les ouvrier.ère.s de l'usine Lip en 1973 révèle-t-il les enjeux de la gauche en Suisse, et comment ces manifestations s'inscrivent-elles dans une dynamique plus large des contestations sociales post-Mai 68 ?
-Questions sous-jacentes :
 
-**Contexte historique** :
+## Questions sous-jacentes :
+
+**Contexte historique:**
 
 Pourquoi le mouvement des ouvrier.ère.s de Lip a-t-il trouvé une résonance en Suisse ?
 Tensions au sein de la gauche helvétique :
 
 Quelles tensions spécifiques existent entre les différents courants de gauche ? Comment se manifestent-elles dans l'organisation des manifestations ?
-**Chronologie et évolution** :
+
+**Chronologie et évolution:**
 
 Comment le paysage du répertoire d’action évolue-t-il de mai à octobre ? Y a-t-il des changements dans l'organisation, les participants, ou les revendications ?
-**Dimensions plus larges **:
+
+**Dimensions plus larges:**
 
 Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mouvements sociaux en Suisse et en Europe durant cette période ?
 
