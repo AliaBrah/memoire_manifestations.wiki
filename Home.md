@@ -37,13 +37,8 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 * [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
 * [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
 
-## Visualisation et analyse de la base de données
+## Visualisation et analyse des données
 
-
-### Création de la base de données
-* [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
-* [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
-
-
+# Base de donnée POLDEM
 * [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/CSV/poldem-protest_6.csv) venant du site de The Observatory for Political Conflict and Democracy ([PolDem](https://poldem.eui.eu/the-observatory/)).
 
