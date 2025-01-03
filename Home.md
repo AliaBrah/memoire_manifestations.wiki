@@ -15,7 +15,8 @@ Comment le cycle de manifestations en solidarité avec les ouvrier.ère.s de l'u
 **Contexte historique:**
 
 Pourquoi le mouvement des ouvrier.ère.s de Lip a-t-il trouvé une résonance en Suisse ?
-Tensions au sein de la gauche helvétique :
+
+**Tensions au sein de la gauche helvétique:**
 
 Quelles tensions spécifiques existent entre les différents courants de gauche ? Comment se manifestent-elles dans l'organisation des manifestations ?
 
