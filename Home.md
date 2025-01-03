@@ -47,5 +47,5 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 Cette base de données a été créée par The Observatory for Political Conflict and Democracy ([PolDem](https://poldem.eui.eu/the-observatory/)). Cet observatoire est une platforme qui produit et héberge différentes données sur des évènements politiques, des campagnes électorales et tout sortes de contestations politiques concernant plusieurs pays européens.
 
 La base de données que nous utilisons s'appelle **Protest events in 6 countries**, elle a été créée en 2020 et elle contient des données concernant des évènements de protestations politiques dans six pays (l'Autriche, le Royaume-Uni, la France, l'Allemagne, les Pays-Bas et la Suisse). Les données on été récoltées en s'appuyant sur des sources médiatiques, c'est-à-dire la presse nationale de chaque pays sur une période allant de 1975 à 2011. 
-* Nettoyage des données et visualisation
+* [Nettoyage et visualisation des données](https://github.com/AliaBrah/memoire_manifestations/wiki/Base-de-données-Protest-events-in-6-countries)
 
