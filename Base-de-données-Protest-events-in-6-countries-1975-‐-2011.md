@@ -66,6 +66,8 @@ Nous avons créer grâce à la sélection de ces modalités et la View précéde
     WHEre
      fe.form IN ('demonstration, protest march', 'illegal demonstration', 'other demonstrative forms', 'protest meeting','demonstration with violence','other symbolic/ludic non-confrontational forms', 'symbolic/ludic confrontational actions', 'other legal confrontational forms', 'other illegal confrontational forms', 'other illegal and violent confrontational forms');
 Finalement, nous avons utilisé cette View pour en créer une autre qui regroupe le nombre de d'évènement de contestation politique avec le même thème par année.
+
+### Requête SQL pour créer la View "themes_75_2011"
     CREATE VIEW themes_75_2011
     AS    
     SELECT 
@@ -84,6 +86,46 @@ Cette View a été exportée en fichier CSV qui sera utilisé pour effectuer la 
 
 # Visualisation des données
 Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+
+# Figure 1: Création graphique linéaire
+
+Ce graphique linéaire à pour but de visualiser l'évolution entre 1979 et 2000 du nombre d'évènements de contestation politique. Nous avons repris la même sélection des modalités de forme de contestation que ci-dessus.
+### Code python
+    import pandas as pd
+    import matplotlib.pyplot as plt
+    import seaborn as sns
+    df = pd.read_csv('analyse_75_2011_forme.csv')
+    # Filtrer les années entre 1975 et 2011 inclus
+    filtered_df = df[(df['year'] >= 1979) & (df['year'] <= 2000)]
+
+    # Groupes d'intérêt pour fk_forme
+    group1 = ['demonstration, protest march', 'illegal demonstration', 'other demonstrative forms', 'protest meeting','demonstration with violence','other symbolic/ludic non-confrontational forms', 'symbolic/ludic confrontational actions', 'other legal confrontational forms', 'other illegal confrontational forms', 'other illegal and violent confrontational forms']
+
+    # Créer des agrégations pour chaque groupe
+    summary = filtered_df.groupby('year').apply(lambda x: pd.Series({
+        'Evenements': x.loc[x['form'].isin(group1), 'event_count'].sum()
+    
+    })).reset_index()
+
+
+    # Créer le graphique
+    plt.figure(figsize=(10, 6))  # Taille du graphique
+
+    # Tracer  une courbe
+    plt.plot(summary['year'], summary['Evenements'], label='Evènements sur la voie publique et meetings', marker='s')
+
+    # Ajouter des légendes et des titres
+    plt.xlabel("Année")
+    plt.ylabel("Nombre d'événements")
+    plt.title("Nombre d'événements de contestation politique en Suisse de 1979 à 2000")
+    plt.legend()
+
+    # Afficher la grille
+    plt.grid(True)
+    plt.show()
+
+### Résultat du code
+
 
 
 ## Fig 2 : graphique linéaire qui démontre les différents thèmes, cause du graphique précédent
