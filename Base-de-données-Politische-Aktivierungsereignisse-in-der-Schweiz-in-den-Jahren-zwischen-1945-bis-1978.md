@@ -106,9 +106,22 @@ Cette visualisation de données permet d'inscrire le cycle de manifestations que
 ![Diagramme à barres distributions des évènements par tranche de 5 ans de 1945 à 1978](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Visualisation/distribution_evenements_45_78.png)
 
 ## Figure 2: Création graphique linéaire
-Ce graphique linéaire à pour but de visualiser l'évolution entre 1967 et 1978 le nombre de grèves et de manifestations sur la voie publique. Nous avons décidé de prendre cette décennie, pour montrer l'influence de Mai 68 sur les manifestations de rue et le retour des grèves dans l'usine à partir de 1971.
+Ce graphique linéaire à pour but de visualiser l'évolution entre 1967 et 1978 le nombre de grèves et d'évènements de contestation politique. Nous avons décidé de prendre cette décennie, pour montrer l'influence de Mai 68 sur les manifestations de rue et le retour des grèves dans l'usine à partir de 1971.
 
-Nous avons regroupé tous les évènements politiques sur la voie publique ensemble pour faire une catégorie "évènements sur la voie publique". C'est-à-dire que les modalités : démonstration publique (aucune info sur l'autorisation), démonstration publique (autorisée), démonstration publique (non-autorisée) et manifestation de rue sont regroupées. Nous avons effectué le même regroupement pour les grèves: Grève classique (moins d'un jour) et Grève classique (plus d'un jour et travailleurs contre patronat) sont réunies sous la catégorie "Grèves".
+Nous avons regroupé tous les évènements politiques sur la voie publique et les meetings ensemble pour faire une catégorie "évènements de contestation politique". Cette décision de regrouper dans une même catégorie les meetings et les démonstrations publiques répond à la manière dont nous avons analyser le cycle d'évènements en solidarité à la grève des Lip en Suisse. En effet, nous avons considéré les meetings comme des évènements politiques faisant partie du cycle de manifestations.
+
+Les modalités suivantes forment le premier groupe:
+* démonstration publique (aucune info sur l'autorisation)
+* démonstration publique (autorisée)
+* démonstration publique (non-autorisée)
+* manifestation de rue
+* Meeting
+
+Nous avons composé le deuxième groupe "Grèves" avec les modalités suivantes:
+* Grève classique (moins d'un jour)
+* Grève classique (plus d'un jour et travailleurs contre patronat)
+
+### Script python
 
     import pandas as pd
     import matplotlib.pyplot as plt
