@@ -17,6 +17,18 @@ Nous avons commencé par créer une View qui regroupe seulement les évènements
     WHERE 
      country = 'CH';
 
-En utilisant cette View nous avons sélectionné les formes d'évènements de protestations qui sont intéressantes pour notre analyse. C'est pourquoi nous avons choisi parmi les 35 modalités de la variable "form", celles qui concernent les évènements sur la voie publique ou qui concernent la lutte ouvrière. 
+En utilisant cette View nous avons sélectionné les formes d'évènements de protestations qui sont intéressantes pour notre analyse. C'est pourquoi nous avons choisi parmi les 35 modalités de la variable "form", celles qui concernent les évènements sur la voie publique et les meetings, comme nous les considérons comme faisant partie des cycle de protestations. Voici les modalités sélectionnées:
+* demonstration, protest march
+* protest meeting
+* illegal demonstration
+* demonstration with violence
+* other symbolic/ludic non-confrontational forms
+* symbolic/ludic confrontational actions
+* other legal confrontational forms
+* other demonstrative forms
+* other illegal confrontational forms
+* other illegal and violent confrontational forms
+
+Nous pouvons souligner que cette base de données ne recense pas les grèves contrairement à la base de données que nous utilisions pour la période entre 1945 et 1978.
 # Visualisation des données
 Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
