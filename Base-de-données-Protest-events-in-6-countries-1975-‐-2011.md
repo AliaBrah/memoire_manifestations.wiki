@@ -17,7 +17,7 @@ Nous avons commencé par créer une View qui regroupe seulement les évènements
      import_75_2011 i 
     WHERE 
      country = 'CH';
-Ensuite, nous avons utilisé cette View pour en créer une autre qui regroupe le nombre de même occurrences des modalités des formes que prend la contestation politique.
+Ensuite, nous avons utilisé cette View pour en créer une autre qui regroupe le nombre de même occurrences des modalités des formes que prend la contestation politique par année.
 ### Requête SQL pour créer la View "evenement_75_2011"
     CREATE VIEW evenement_75_2011
     AS
@@ -34,10 +34,10 @@ Ensuite, nous avons utilisé cette View pour en créer une autre qui regroupe le
      fe.year, 
      fe.form;
 
-Cette View a été exportée en fichier CSV qui sera utilisé pour effectuer la première visualisation de données.
+Cette View a été exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/CSV/analyse_75_2011_forme.csv) qui sera utilisé pour effectuer la première visualisation de données.
 
 ## Selection des modalités
-Ensuite, nous avons sélectionné les formes d'évènements de protestations qui sont intéressantes pour notre analyse. C'est pourquoi nous avons choisi parmi les 35 modalités de la variable "form", celles qui concernent les évènements sur la voie publique et les meetings, comme nous les considérons comme faisant partie des cycle de protestations. Voici les modalités sélectionnées:
+Ensuite, nous avons sélectionné les formes d'évènements de protestations qui sont intéressantes pour notre analyse. C'est pourquoi nous avons choisi parmi les 35 modalités de la variable "form", celles qui concernent les évènements sur la voie publique et les meetings. Voici les modalités sélectionnées:
 * demonstration, protest march
 * protest meeting
 * illegal demonstration
@@ -81,10 +81,10 @@ Finalement, nous avons utilisé cette View pour en créer une autre qui regroupe
     ORDER BY 
      vg.year, 
      vg.goal_recode;
-Cette View a été exportée en fichier CSV qui sera utilisé pour effectuer la seconde visualisation de données.
+Cette View a été exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/CSV/analyse_75_2011_theme.csv) qui sera utilisé pour effectuer la seconde visualisation de données.
 
 # Visualisation des données
-Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/Python/analyse_75_2011.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création graphique linéaire
 
@@ -124,9 +124,10 @@ Ce graphique linéaire à pour but de visualiser l'évolution entre 1979 et 2000
     plt.show()
 
 ### Résultat du code
+![graphique linéaire 1979 à 2000](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/Visualisation/distribution_evenements_79_2000.png)
 
 ## Fig 2 : Graphique linéaire des thèmes
-Ce graphique linéaire a comme but de montrer les différentes causes et thèmes qui ont motivés les évènements de contestation de la Figure 1.
+Ce graphique linéaire a comme but de montrer les différentes causes et thèmes qui ont motivés les évènements de contestation de la figure 1.
 ### Selection des modalités et catégorisation
 La variable "goal_recode" est composée de 22 modalités, nous avons décidé de les regrouper en 4 catégories: 
 1. **Nouveaux mouvement sociaux (NMS)**: cette catégorie regroupe les luttes pour l'environnement, la solidarité interne aux étrangers ou l'antiracisme, les luttes féministes et les luttes LGBTQIA+, le mouvement des autonomes. Elle est s'appuie sur la définition donnée par Didier Chabanet dans _le Dictionnaire des mouvements sociaux_. Il définit ces derniers comme les luttes qui ont pris de l'importance à partir des années 60 et dans le sillage de Mai 68 et qui se développent en dehors de la sphère industrielle.
@@ -179,3 +180,4 @@ La variable "goal_recode" est composée de 22 modalités, nous avons décidé de
     plt.grid(True)
     plt.show()
 ### Résultat du code
+![graphique linéaire thèmes 1979 à 2000](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/Visualisation/themes_evenements_79_2000.png)
