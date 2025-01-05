@@ -18,6 +18,24 @@ Nous avons commencé par créer une View qui regroupe seulement les évènements
      import_75_2011 i 
     WHERE 
      country = 'CH';
+Ensuite, nous avons utilisé cette View pour en créer une autre qui regroupe le nombre de même occurrences des modalités des formes que prend la contestation politique.
+### Requête SQL pour créer la View "evenement_75_2011"
+    CREATE VIEW evenement_75_2011
+    AS
+    SELECT 
+     fe.year,
+     fe.form ,
+     COUNT(*) AS event_count -- Nombre d'événements pour chaque combinaison
+    FROM 
+     filtred_event fe  -- Utilisez la table créée précédemment ou votre table d'origine
+    GROUP BY 
+     fe.year,
+     fe.form 
+    ORDER BY 
+     fe.year, 
+     fe.form;
+
+Cette View a été exportée en fichier CSV qui sera utilisé pour effectuer la première visualisation de données.
 
 ## Selection des modalités
 Ensuite, nous avons sélectionné les formes d'évènements de protestations qui sont intéressantes pour notre analyse. C'est pourquoi nous avons choisi parmi les 35 modalités de la variable "form", celles qui concernent les évènements sur la voie publique et les meetings, comme nous les considérons comme faisant partie des cycle de protestations. Voici les modalités sélectionnées:
@@ -34,8 +52,35 @@ Ensuite, nous avons sélectionné les formes d'évènements de protestations qui
 
 Nous pouvons souligner que cette base de données ne recense pas les grèves contrairement à la base de données que nous utilisions pour la période entre 1945 et 1978.
 
-## Filtrer les données et création d'une deuxième View
-Après avoir sélectionné les modalités qui nous intéressent nous avons créé une table en filtrant la View "filtred_event". Voici la requête SQL pour 
+## Filtrer les données et création d'une View reprenant les modalités sélectionnées
+Nous avons créer grâce à la sélection de ces modalités et la View précédente une nouvelle qui reprend les modalités et leur "goal_recode", c'est-à-dire le thème ou la cause qui a motivé l'évènement de contestation politique.
+### Requête SQL pour créer la View "view_goal_75_2011"
+    CREATE VIEW view_goal_75_2011
+    AS   
+    SELECT 
+     fe.year,
+     fe.form ,
+     fe.goal_recode 
+    FROM 
+     filtred_event fe  -- Utilisez la table créée précédemment
+    WHEre
+     fe.form IN ('demonstration, protest march', 'illegal demonstration', 'other demonstrative forms', 'protest meeting','demonstration with violence','other symbolic/ludic non-confrontational forms', 'symbolic/ludic confrontational actions', 'other legal confrontational forms', 'other illegal confrontational forms', 'other illegal and violent confrontational forms');
+Finalement, nous avons utilisé cette View pour en créer une autre qui regroupe le nombre de d'évènement de contestation politique avec le même thème par année.
+    CREATE VIEW themes_75_2011
+    AS    
+    SELECT 
+     vg.year,
+     vg.goal_recode ,
+     COUNT(*) AS event_count -- Nombre d'événements pour chaque combinaison
+    FROM 
+     view_goal_75_2011 vg  -- Utilisez la table créée précédemment ou votre table d'origine
+    GROUP BY 
+     vg.year,
+     vg.goal_recode 
+    ORDER BY 
+     vg.year, 
+     vg.goal_recode;
+Cette View a été exportée en fichier CSV qui sera utilisé pour effectuer la seconde visualisation de données.
 
 # Visualisation des données
 Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
