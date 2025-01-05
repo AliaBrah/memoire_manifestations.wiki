@@ -3,6 +3,7 @@ Cette page a comme but de détailler les étapes de nettoyage des données et de
 # Nettoyage des données
 Le nettoyage des données s'est fait grâce à l'importation des données dans une [nouvelle base](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Base_donnees/base_45_78.db), afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
 
+## Selection des modalités
 Comme la base de données possède une grande quantité d'informations, notamment 394 variables, nous nous sommes intéressés à la forme qu'ont pris les diverses activités politiques. La variable "form1" possède 92 modalités. Nous en avons sélectionnées 8. Ces dernières sont les suivantes:
 
 * clé primaire de la forme : 21, nom de la forme: Démonstration publique (autorisée)
