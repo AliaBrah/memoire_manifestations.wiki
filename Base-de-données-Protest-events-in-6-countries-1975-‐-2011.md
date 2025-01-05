@@ -17,5 +17,6 @@ Nous avons commencé par créer une View qui regroupe seulement les évènements
     WHERE 
      country = 'CH';
 
+En utilisant cette View nous avons sélectionné les formes d'évènements de protestations qui sont intéressantes pour notre analyse. C'est pourquoi nous avons choisi parmi les 35 modalités de la variable "form", celles qui concernent les évènements sur la voie publique ou qui concernent la lutte ouvrière. 
 # Visualisation des données
 Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
