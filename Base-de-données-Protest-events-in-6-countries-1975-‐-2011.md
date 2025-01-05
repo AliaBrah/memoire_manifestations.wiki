@@ -44,11 +44,11 @@ Le script python qui regroupe la visualisation de données produites pour le tra
 ## Fig 2 : graphique linéaire qui démontre les différents thèmes, cause du graphique précédent
 
 22 modalité dans la "goal_recode", nous avons décidé de les regrouper en 4 catégories: 
-1. Nouveaux mouvement sociaux (NMS): cette catégorie regroupe les luttes pour l'environnement, la solidarité interne aux étrangers ou l'antiracisme, les luttes féministes et les luttes LGBTQIA+.
-* modalités: Anti-Nuclear Energy, Environment,  Homosexuals, Solidarity internal (incl. anti-racism), Foreigners internal, Women.
-2. Les mouvements pour les droits humains et la solidarité internationale: Même si cela peut être catégorisé dans les NMS, nous voulons faire une catégorie pour la lutte pour les droits civiles, la paix, la solidarité internationale. C'est-à-dire, ce qui se passe en dehors de la Suisse.
-* Civil rights, Foreigners external, Peace, Solidarity external, Other right, Internat. cooperation (incl. EU), Global justice mobilization.
-3. Lutte ouvrière: nous avons mis dans cette catégorie en plus des ouvriers, les manifestations organisées par les agriculteurs, comme ils sont des travailleurs.
-* Labor, Farmers.
-4. Les autres thèmes: cette catégorie regroupe toutes les manifestations qui concernent les mobilisations régionales ou de droite.
-* Others, Countermobilization NSM, Other left, Regionalist mobilization, Right-wing extremism, Squatters, autonomous youth, Education
+1. **Nouveaux mouvement sociaux (NMS)**: cette catégorie regroupe les luttes pour l'environnement, la solidarité interne aux étrangers ou l'antiracisme, les luttes féministes et les luttes LGBTQIA+.
+* Modalités qui composent la catégorie: Anti-Nuclear Energy, Environment,  Homosexuals, Solidarity internal (incl. anti-racism), Foreigners internal, Women.
+2. **Les mouvements pour les droits humains et la solidarité internationale**: Même si cela peut être catégorisé dans les NMS, nous voulons faire une catégorie pour la lutte pour les droits civiles, la paix, la solidarité internationale. C'est-à-dire, ce qui se passe en dehors de la Suisse.
+* Modalités qui composent la catégorie: Civil rights, Foreigners external, Peace, Solidarity external, Other right, Internat. cooperation (incl. EU), Global justice mobilization.
+3. **Lutte ouvrière**: nous avons mis dans cette catégorie en plus des ouvriers, les manifestations organisées par les agriculteurs, comme ils sont des travailleurs.
+* Modalités qui composent la catégorie: Labor, Farmers.
+4. **Les autres thèmes**: cette catégorie regroupe toutes les manifestations qui concernent les mobilisations régionales ou de droite.
+* Modalités qui composent la catégorie: Others, Countermobilization NSM, Other left, Regionalist mobilization, Right-wing extremism, Squatters, autonomous youth, Education
