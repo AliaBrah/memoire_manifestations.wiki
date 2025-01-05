@@ -54,5 +54,5 @@ Cette base de données a été créée par The Observatory for Political Conflic
 
 La base de données que nous utilisons s'appelle **[Protest events in 6 countries](https://poldem.eui.eu/data-overview/)**, elle a été créée en 2020 et elle contient des données concernant des évènements de protestations politiques dans six pays (l'Autriche, le Royaume-Uni, la France, l'Allemagne, les Pays-Bas et la Suisse). Les données on été récoltées en s'appuyant sur des sources médiatiques, c'est-à-dire la presse nationale de chaque pays sur une période allant de **1975 à 2011**. La base de données contient 19740 cas détaillés par 19 variables.
 
-* [Nettoyage et visualisation des données](https://github.com/AliaBrah/memoire_manifestations/wiki/Base-de-données-Protest-events-in-6-countries)
+* [Nettoyage et visualisation des données](https://github.com/AliaBrah/memoire_manifestations/wiki/Base-de-données-Protest-events-in-6-countries-1975-%E2%80%90-2011)
 
