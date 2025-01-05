@@ -1,8 +1,7 @@
 Cette page a comme but de détailler les étapes de nettoyage des données et de la création de la visualisation de données utilisée pour notre analyse.
-Les données de base se trouvent dans ce [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/CSV/poldem-protest_6.csv)
 
 # Nettoyage des données
-Le nettoyage des données s'est fait grâce à l'importation des données dans une [nouvelle base], afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
+Le nettoyage des données s'est fait grâce à l'importation des données dans une [nouvelle base](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/Base_donnees/base_75_2011.db), afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
 
 ## Création d'une première View des évènements qui se déroulent en Suisse
 Nous avons commencé par créer une View qui regroupe seulement les évènements concernant la Suisse.
