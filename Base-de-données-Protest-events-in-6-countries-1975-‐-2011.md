@@ -30,7 +30,7 @@ En utilisant cette View nous avons sélectionné les formes d'évènements de pr
 * other illegal and violent confrontational forms
 
 Nous pouvons souligner que cette base de données ne recense pas les grèves contrairement à la base de données que nous utilisions pour la période entre 1945 et 1978.
-# Filtrer les données et création d'une deuxième View
+## Filtrer les données et création d'une deuxième View
 Après avoir sélectionné les modalités qui nous intéressent nous avons créé une table en filtrant la View "filtred_event". Voici la requête SQL pour 
 # Visualisation des données
 Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
