@@ -87,10 +87,10 @@ Cette View a été exportée en fichier CSV qui sera utilisé pour effectuer la 
 # Visualisation des données
 Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver ici. Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
-# Figure 1: Création graphique linéaire
+## Figure 1: Création graphique linéaire
 
-Ce graphique linéaire à pour but de visualiser l'évolution entre 1979 et 2000 du nombre d'évènements de contestation politique. Nous avons repris la même sélection des modalités de forme de contestation que ci-dessus.
-### Code python
+Ce graphique linéaire à pour but de visualiser l'évolution entre 1979 et 2000 du nombre d'évènements de contestation politique. Nous avons décidé de commencer la visualisation en 1979, comme nous avons déjà effectué une visualisation de données jusqu'en 1978 grâce à une autre base de données. Nous avons choisi de circonscrire ce graphique jusqu'en 2000, afin que la visualisation de données couvre la deuxième moitié du XXe siècle. Nous avons repris la même sélection des modalités de forme de contestation que ci-dessus.
+### Script python
     import pandas as pd
     import matplotlib.pyplot as plt
     import seaborn as sns
@@ -126,11 +126,10 @@ Ce graphique linéaire à pour but de visualiser l'évolution entre 1979 et 2000
 
 ### Résultat du code
 
-
-
-## Fig 2 : graphique linéaire qui démontre les différents thèmes, cause du graphique précédent
-
-22 modalité dans la "goal_recode", nous avons décidé de les regrouper en 4 catégories: 
+## Fig 2 : Graphique linéaire des thèmes
+Ce graphique linéaire a comme but de montrer les différentes causes et thèmes qui ont motivés les évènements de contestation de la Figure 1.
+### Selection des modalités et catégorisation
+La variable "goal_recode" est composée de 22 modalités, nous avons décidé de les regrouper en 4 catégories: 
 1. **Nouveaux mouvement sociaux (NMS)**: cette catégorie regroupe les luttes pour l'environnement, la solidarité interne aux étrangers ou l'antiracisme, les luttes féministes et les luttes LGBTQIA+, le mouvement des autonomes. Elle est s'appuie sur la définition donnée par Didier Chabanet dans _le Dictionnaire des mouvements sociaux_. Il définit ces derniers comme les luttes qui ont pris de l'importance à partir des années 60 et dans le sillage de Mai 68 et qui se développent en dehors de la sphère industrielle.
 * Modalités qui composent la catégorie: Anti-Nuclear Energy, Environment,  Homosexuals, Solidarity internal (incl. anti-racism), Foreigners internal, Women, Other left, Squatters, autonomous youth.
 2. **Les mouvements pour les droits humains et la solidarité internationale**: Même si cela peut être catégorisé dans les NMS, nous voulons faire une catégorie pour la lutte pour les droits civiles, la paix, la solidarité internationale. C'est-à-dire, ce qui se passe en dehors de la Suisse.
@@ -139,3 +138,45 @@ Ce graphique linéaire à pour but de visualiser l'évolution entre 1979 et 2000
 * Modalités qui composent la catégorie: Labor, Farmers.
 4. **Les autres thèmes**: cette catégorie regroupe toutes les manifestations qui concernent les mobilisations régionales ou de droite.
 * Modalités qui composent la catégorie: Others, Countermobilization NSM, Other left, Regionalist mobilization, Right-wing extremism, Squatters, autonomous youth, Education.
+
+### Script python
+    df = pd.read_csv('analyse_75_2011_theme.csv')
+    # Filtrer les années entre 1975 et 2011 inclus
+    filtered_df = df[(df['year'] >= 1979) & (df['year'] <= 2000)]
+
+    # Groupes d'intérêt pour fk_forme
+    group1 = ['Anti-Nuclear Energy', 'Environment', 'Homosexuals', 'Solidarity internal (incl. anti-racism)', 'Foreigners internal', 'Women', 'Other left', 'Squatters, autonomous youth']
+    group2 = ['Civil rights', 'Foreigners external', 'Peace', 'Solidarity external', 'Other right', 'Internat. cooperation (incl. EU)', 'Global justice mobilization']
+    group3 = ['Labor', 'Farmers']
+    group4 = ['Others', 'Countermobilization NSM', 'Regionalist mobilization', 'Right-wing extremism', 'Education']
+    # Créer des agrégations pour chaque groupe
+    summary = filtered_df.groupby('year').apply(
+        lambda group: pd.Series({
+            'NMS': group.loc[group['goal_recode'].isin(group1), 'event_count'].sum(),
+            'Sol_internationale': group.loc[group['goal_recode'].isin(group2), 'event_count'].sum(),
+            'Lutte_ouvriere': group.loc[group['goal_recode'].isin(group3), 'event_count'].sum(),
+            'Autres': group.loc[group['goal_recode'].isin(group4), 'event_count'].sum(),
+        })
+    ).reset_index()
+
+
+    # Créer le graphique
+    plt.figure(figsize=(10, 6))  # Taille du graphique
+
+    # Tracer  une courbe
+    plt.plot(summary['year'], summary['NMS'], label='NMS', marker='s')
+    plt.plot(summary['year'], summary['Sol_internationale'], label='Solidarité internationale', marker='o')
+    plt.plot(summary['year'], summary['Lutte_ouvriere'], label='Lutte ouvrière', marker='^')
+    plt.plot(summary['year'], summary['Autres'], label='Autres', marker='v')
+
+
+    # Ajouter des légendes et des titres
+    plt.xlabel("Année")
+    plt.ylabel("Nombre d'événements")
+    plt.title("Thèmes des événements de contestation politique en Suisse de 1979 à 2000")
+    plt.legend()
+
+    # Afficher la grille
+    plt.grid(True)
+    plt.show()
+### Résultat du code
