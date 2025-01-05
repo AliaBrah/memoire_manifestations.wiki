@@ -4,8 +4,9 @@ Les données de base se trouvent dans ce [fichier CSV](https://github.com/AliaBr
 # Nettoyage des données
 Le nettoyage des données s'est fait grâce à l'importation des données dans une [nouvelle base], afin de pouvoir les travailler et les nettoyer grâce à des requêtes SQL sur DBeaver.
 
-Nous avons commencé par créer une View qui regroupe seulement les évènements concernant la Suisse. Voici la requête SQL pour créer la View "filtred_event":
-   
+Nous avons commencé par créer une View qui regroupe seulement les évènements concernant la Suisse.
+### Requête SQL pour créer la View "filtred_event"
+  
     SELECT -- sélection des variables qui nous intéressent
      i.country,
      i.year,
