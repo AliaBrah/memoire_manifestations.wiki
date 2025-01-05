@@ -134,12 +134,12 @@ Nous avons composé le deuxième groupe "Grèves" avec les modalités suivantes:
     filtered_df = df[(df['ajahr'] >= 67) & (df['ajahr'] <= 78)]
 
     # Groupes d'intérêt pour fk_forme
-    group1 = [21, 22, 23, 24]
+    group1 = [21, 22, 23, 24, 25]
     group2 = [32, 33]
 
     # Créer des agrégations pour chaque groupe
     summary = filtered_df.groupby('ajahr').apply(lambda x: pd.Series({
-    'Evenements_publique': x.loc[x['fk_forme'].isin(group1), 'nombre_evenements'].sum(),
+    'Evenements_contestation_politique': x.loc[x['fk_forme'].isin(group1), 'nombre_evenements'].sum(),
     'Greves': x.loc[x['fk_forme'].isin(group2), 'nombre_evenements'].sum()
     })).reset_index()
 
@@ -148,12 +148,12 @@ Nous avons composé le deuxième groupe "Grèves" avec les modalités suivantes:
 
     # Tracer les deux courbes
     plt.plot(summary['ajahr'], summary['Greves'], label='Grèves', marker='o')
-    plt.plot(summary['ajahr'], summary['Evenements_publique'], label='Evènements sur la voie publique', marker='s')
+    plt.plot(summary['ajahr'], summary['Evenements_contestation_politique'], label='Evènements sur la voie publique', marker='s')
  
     # Ajouter des légendes et des titres
     plt.xlabel("Année")
     plt.ylabel("Nombre d'événements")
-    plt.title("Nombre d'événements sur la voie publique et de grèves en Suisse de 1967 à 1978")
+    plt.title("Nombre d'événements de contestation politique et de grèves en Suisse de 1967 à 1978")
     plt.legend()
 
     # Afficher la grille
