@@ -111,10 +111,10 @@ Ce graphique linéaire à pour but de visualiser l'évolution entre 1967 et 1978
 Nous avons regroupé tous les évènements politiques sur la voie publique et les meetings ensemble pour faire une catégorie "évènements de contestation politique". Cette décision de regrouper dans une même catégorie les meetings et les démonstrations publiques répond à la manière dont nous avons analyser le cycle d'évènements en solidarité à la grève des Lip en Suisse. En effet, nous avons considéré les meetings comme des évènements politiques faisant partie du cycle de manifestations.
 
 Les modalités suivantes forment le premier groupe:
-* démonstration publique (aucune info sur l'autorisation)
-* démonstration publique (autorisée)
-* démonstration publique (non-autorisée)
-* manifestation de rue
+* Démonstration publique (aucune info sur l'autorisation)
+* Démonstration publique (autorisée)
+* Démonstration publique (non-autorisée)
+* Manifestation de rue
 * Meeting
 
 Nous avons composé le deuxième groupe "Grèves" avec les modalités suivantes:
