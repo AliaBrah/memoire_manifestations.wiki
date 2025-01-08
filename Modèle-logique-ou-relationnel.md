@@ -1,7 +1,7 @@
-Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/cycle_manifestation.db) que nous avons créé. Chaque puce indique une table dans la base de données et les relations qu'il y a entre les tables. Cette conceptualisation est ordonnée selon l'ordre alphabétique.
+Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/cycle_manifestation.db) que nous avons créée. Chaque puce indique une table dans la base de données, chaque propriété représente une variable et les relations qu'il y a entre les tables sont les clés étrangère et mise en gras "fk", qui signifie foreign key. Cette conceptualisation est ordonnée selon l'ordre alphabétique, qui est celui dans la base de données.
 
-* cause (_pk_cause_, nom, definition, type)
-* évènement (_pk_evenement_, nom, date, heure_debut, heure_fin, type, nombre_personnes, statut_legal, **fk_lieu_debut**, **fk_lieu_fin**)
+* cause (_pk_cause_, nom)
+* evenement (_pk_evenement_, nom, date, heure_debut, heure_fin, type, nombre_personnes, statut_legal, **fk_lieu_debut**, **fk_lieu_fin**)
 * liaison_source_evenement (**fk_source**, **fk_evenement**)
 * liaison_cause_evenement (**fk_cause**, **fk_evenement**, **fk_source**)
 * liaison_evenement_evenement (**fk_evenement_cible**, **fk_evenement_source**, importance)
@@ -9,10 +9,13 @@ Cette page a pour but de conceptualiser explicitement la [base de données](http
 * liaison_org_organisation_evenement (**fk_organisation**, **fk_evenement**, **fk_source**)
 * liaison_pres_organisation_evenement (**fk_organisation**, **fk_evenement**, **fk_source**)
 * lieu (_pk_lieu_, nom, ville, NPA, rue, pays, latitude, longitude)
-* membre (_pk_membre_, annee_début, annee_fin, **fk_rôle**, **fk_organisation**, **fk_personne**, **fk_source**)
-* moyen_action (_pk_moyen_action_, nom, definition, type)
+* membre (_pk_membre_, **fk_rôle**, **fk_organisation**, **fk_personne**, **fk_source**)
+* moyen_action (_pk_moyen_action_, nom, definition)
 * organisation_association (_pk_organisation_, nom, definition)
 * participation (_pk_participation_, **fk_evenement**, **fk_personne**, **fk_source**)
-* personne (_pk_personne_, prenom, nom, genre, metier, age)
+* personne (_pk_personne_, prenom, nom, genre)
 * role (_pk_role_, nom)
 * source (_pk_source_, cote, auteur_ice, titre, pagination, date, type, institution, url)
+
+## Commentaire
+Toutes les tables "liaison" représentent une relation de "n" à "n" dans le MDC. Ces tables sont nécessaires comme "n" objets peuvent être en relation avec "n" autres objets. Par exemple il y a plusieurs moyens d'action qui peuvent être utilisés lors de différents évènements.
