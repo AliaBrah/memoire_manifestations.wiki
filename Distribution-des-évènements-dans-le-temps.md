@@ -15,5 +15,9 @@ Nous avons commencé par créer une View qui regroupe tous les évènements du c
     FROM evenement e 
     JOIN lieu l 
     ON e.fk_lieu_debut = l.pk_lieu;
-Cette View a été exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/CSV/analyse_75_2011_forme.csv) qui sera utilisé pour effectuer la visualisation de données.
+Nous avons supprimé certains évènements qui sont certes des jalons importants qui explique le cycle de manifestations, mais qui ne sont pas des évènements de contestation. Les évènements supprimés sont les suivants:
+* pk_evenement: 9, nom: début de l'occupation de l'usine
+* pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
+* pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
+Après avoir nettoyé la table, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/CSV/analyse_75_2011_forme.csv) qui sera utilisé pour effectuer la visualisation de données.
 # Visualisation des données
