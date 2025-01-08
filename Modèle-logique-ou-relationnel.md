@@ -1,4 +1,4 @@
-Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/Data_base_donnee/Base_donnee/cycle_manifestation.db) que nous avons créé. Chaque puce indique une table dans la base de données et les relations qu'il y a entre les tables. Cette conceptualisation est ordonnée selon l'ordre alphabétique.
+Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/cycle_manifestation.db) que nous avons créé. Chaque puce indique une table dans la base de données et les relations qu'il y a entre les tables. Cette conceptualisation est ordonnée selon l'ordre alphabétique.
 
 * cause (_pk_cause_, nom, definition, type)
 * évènement (_pk_evenement_, nom, date, heure_debut, heure_fin, type, nombre_personnes, statut_legal, **fk_lieu_debut**, **fk_lieu_fin**)
