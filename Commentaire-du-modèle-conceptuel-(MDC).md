@@ -1,6 +1,8 @@
-Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/blob/main/MDC/MDC.drawio). Les objets sont ordonnés selon leur typologie, c'est à dire si ce sont des _persistent item_, en vert dans le fichier ou des _temporal entity_ en rose dans le fichier.
+Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/blob/main/MDC/MDC.drawio) de la base de données. Cette étape est primordiale pour construire une base de données qui fonctionne, car chaque objet et chaque relation entre les objets vont être retranscrit respectivement en tableaux et en liaisons via des clés étrangères.
 
-![](https://github.com/AliaBrah/memoire_manifestations/blob/main/MDC/MDC.png)
+Dans le MDC ci-dessous, les objets sont ordonnés selon leur typologie, c'est-à-dire s'ils sont des _persistent item_, ils sont représenté en vert et s'ils sont des _temporal entity_ en rose.
+## Modèle conceptuel de la base de données
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/MDC/MDC.png)
 
 # **Persistent item**
 ## Cause
