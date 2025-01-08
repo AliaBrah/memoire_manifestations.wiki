@@ -22,9 +22,9 @@ Nous avons supprimé certains évènements qui sont certes des jalons importants
 * pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
 * pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
 
-Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/CSV/analyse_75_2011_forme.csv) qui sera utilisé pour effectuer la visualisation de données.
+Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_temps_evenements.csv) qui sera utilisé pour effectuer la visualisation de données.
 # Visualisation des données
-Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/Python/analyse_75_2011.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un diagramme à barre de distribution temporelle des évènements
 
@@ -64,3 +64,5 @@ Ce diagramme à barres à comme but de représenter la distribution des évènem
         legend_title="Pays"
     )
 ### Résultat du code
+![dist](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.png)
+[Format HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.html)
