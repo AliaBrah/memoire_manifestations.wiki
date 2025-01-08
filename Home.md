@@ -31,7 +31,7 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 # Base de données créée pour le travail de Master
 
 ## Phase exploratoire
-* [Problématiques et questions de recherche](https://github.com/AliaBrah/memoire_manifestations/wiki/Problématiques-de-la-recherche)
+* [Questions de recherche](https://github.com/AliaBrah/memoire_manifestations/wiki/Questions-de-la-recherche)
 
 ## Création de la base de données
 * [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
