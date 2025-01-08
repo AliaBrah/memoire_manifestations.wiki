@@ -64,5 +64,8 @@ Ce diagramme à barres à comme but de représenter la distribution des évènem
         legend_title="Pays"
     )
 ### Résultat du code
+Chaque barre représente un évènement du cycle de manifestations. Lorsque plusieurs barres sont empilées, cela signifie qu'il y a eu plusieurs évènements le même jour, par exemple le 18 mai 1973. Nous avons représenté les évènements qui se passent en France, car ils influencent la dynamique du cycle de solidarité en Suisse.
+ 
 ![dist](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.png)
-[Format HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.html)
+
+Nous avons aussi créé un [Format HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.html) interactif, sur lequel nous pouvons voir s'afficher les dates de chaque évènement.
