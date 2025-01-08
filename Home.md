@@ -37,7 +37,7 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 * [Commentaire du modèle conceptuel (MDC)](https://github.com/AliaBrah/memoire_manifestations/wiki/Commentaire-du-modèle-conceptuel-(MDC))
 * [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
 
-## Visualisation et analyse des données
+## Nettoyage et visualisation des données
 * [Distribution des évènements dans le temps](https://github.com/AliaBrah/memoire_manifestations/wiki/Distribution-des-évènements-dans-le-temps)
 * [Evolution des moyens d'action](https://github.com/AliaBrah/memoire_manifestations/wiki/Evolution-des-moyens-d'actions-collectives)
 * [Analyse de réseaux](https://github.com/AliaBrah/memoire_manifestations/wiki/Analyse-de-réseaux)
