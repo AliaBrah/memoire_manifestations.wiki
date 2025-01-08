@@ -16,7 +16,7 @@ Nous avons commencé par créer une View qui regroupe tous les évènements du c
     JOIN lieu l 
     ON e.fk_lieu_debut = l.pk_lieu
     WHERE 
-    e.pk_evenement NOT IN (9, 19, 31);;
+    e.pk_evenement NOT IN (9, 19, 31);
 Nous avons supprimé certains évènements qui sont certes des jalons importants qui expliquent le cycle de manifestations, mais qui ne sont pas des évènements de contestation. Les évènements supprimés sont les suivants:
 * pk_evenement: 9, nom: début de l'occupation de l'usine
 * pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
