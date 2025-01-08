@@ -20,3 +20,5 @@ Cette page a pour but de conceptualiser explicitement la [base de données](http
 
 ## Commentaire
 Toutes les tables "liaison" représentent une relation de "n" à "n" dans le MDC. Ces tables sont nécessaires comme "n" objets peuvent être en relation avec "n" autres objets. Par exemple il y a plusieurs moyens d'action qui peuvent être utilisés lors de différents évènements.
+
+Tous les accents des mots ont été retirés, afin de permettre le bon fonctionnement de la base de données.
