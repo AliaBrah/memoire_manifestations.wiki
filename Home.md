@@ -39,7 +39,7 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 
 ## Visualisation et analyse des données
 * Distribution des évènements dans le temps[Distribution des évènements dans le temps](https://github.com/AliaBrah/memoire_manifestations/wiki/Distribution-des-évènements-dans-le-temps)
-* évolution des moyens d'actions
+* [Evolution des moyens d'action](https://github.com/AliaBrah/memoire_manifestations/wiki/Evolution-des-moyens-d'actions-collectives)
 * analyse de réseaux
 * représentation spatiale
 
