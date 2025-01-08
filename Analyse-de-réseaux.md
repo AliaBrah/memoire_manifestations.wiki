@@ -1,4 +1,4 @@
-Cette page a comme but de détailler les étapes de nettoyage des données et de la création des visualisations de données utilisées pour analyser les réseaux qui se sont tissés lors du cycle de manifestations.
+Cette page a comme but de détailler les étapes de nettoyage des données et de la création des visualisations de données utilisées pour analyser les réseaux qui se sont tissés lors du cycle de manifestations et l'implication de chaque organisation.
 
 # Nettoyage des données
 
@@ -44,7 +44,7 @@ Nous avons supprimé certains évènements qui sont certes des jalons importants
 pk_evenement: 9, nom: début de l'occupation de l'usine
 pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
 pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
-Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_temps_evenements.csv) qui sera utilisé pour effectuer les visualisations de données.
+Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_reseaux_association_evenement.csv) qui sera utilisé pour effectuer les visualisations de données.
 
 # Visualisation des données
 
@@ -225,6 +225,7 @@ Pour cette visualisation j'ai ajouté au script de la figure 2 la fusion des deu
         'Parti ouvrier et populaire (POP)': 'Parti ouvrier et populaire POP'
     })
 Ensuite j'ai ajouté le filtre qui sélectionne seulement les organisations présentent à au moins deux évènements:
+
     # Filtrer les organisations qui sont allées à au moins 2 événements
     org_event_count = org_event_count[org_event_count >= 2]
 
