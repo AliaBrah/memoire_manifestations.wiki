@@ -38,7 +38,7 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 * [Modèle logique ou relationnel](https://github.com/AliaBrah/memoire_manifestations/wiki/Modèle-logique-ou-relationnel)
 
 ## Visualisation et analyse des données
-* distribution des évènements dans le temps
+* Distribution des évènements dans le temps[Distribution des évènements dans le temps](https://github.com/AliaBrah/memoire_manifestations/wiki/Distribution-des-évènements-dans-le-temps)
 * évolution des moyens d'actions
 * analyse de réseaux
 * représentation spatiale
