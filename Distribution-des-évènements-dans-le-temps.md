@@ -69,3 +69,11 @@ Chaque barre représente un évènement du cycle de manifestations. Lorsque plus
 ![dist](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.png)
 
 Nous avons aussi créé un [Format HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.html) interactif, sur lequel nous pouvons voir s'afficher les dates de chaque évènement.
+
+## Figure 2: Visualisation avec des points (ou bulles) par pays, type et date
+Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python peut être consulté [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
+
+Cette visualisation visent à mettre en évidence la chronologie des événements et la dynamique du cycle de manifestations.
+### Résultat du code
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_pays_et_date.jpg)
+
