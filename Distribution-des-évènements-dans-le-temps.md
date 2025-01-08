@@ -24,3 +24,43 @@ Nous avons supprimé certains évènements qui sont certes des jalons importants
 
 Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/CSV/analyse_75_2011_forme.csv) qui sera utilisé pour effectuer la visualisation de données.
 # Visualisation des données
+Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/Python/analyse_75_2011.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+
+## Figure 1: Création d'un diagramme à barre de distribution temporelle des évènements
+
+Ce diagramme à barres à comme but de représenter la distribution des évènements du cycle de manifestations en solidarité au personnel de Lip entre mai 1973 et octobre 1973. Ces deux bornes chronologiques sont le début du cycle de solidarité en Suisse avec la première manifestation de rue en Suisse le 18 mai 1973 et l'autre borne est le dernier évènement en solidarité que nous avons trouvé en Suisse, c'est-à-dire un film-meeting organisé le 25 octobre 1973.
+
+### Script python
+    import pandas as pd
+    import matplotlib.pyplot as plt
+    import numpy as np
+    import scipy.stats as stats
+    import seaborn as sns
+    from fanalysis.ca import CA 
+    from fanalysis.mca import MCA
+    import plotly.express as px
+    # Importation du fichier csv qui se trouve dans le même dossier que le notebook
+    data = pd.read_csv('../CSV/analyse_temps_evenements.CSV')
+
+    # Regrouper les événements par date et pays, et compter le nombre d'événements
+    events_per_day = data.groupby(['date_debut', 'pays']).size().reset_index(name='count')
+
+    # Créer un diagramme à barres avec une seule couleur par pays
+    fig = px.bar(events_per_day, 
+                 x='date_debut', 
+                 y='count', 
+                 color='pays',  # Utiliser le pays pour colorier les événements
+                 title="Distribution des évènements par jour et pays du cycle de manifestations mai à octobre 1973",  # Titre du graphique
+                 labels={"date_debut": "Date", "count": "Nombre d'événements", "pays": "Pays"},  # Étiquettes
+                 height=400,  # Hauteur du graphique
+                 color_discrete_map={'Suisse': 'red', 'France': 'blue'})  # Définir les couleurs
+
+    # Personnalisation du graphique
+    fig.update_layout(
+        xaxis_title="Date",
+        yaxis_title="Nombre d'événements",
+        barmode='stack',  # Empiler les événements qui ont lieu le même jour
+        xaxis=dict(tickformat='%Y-%m-%d', tickangle=45),  # Format des dates
+        legend_title="Pays"
+    )
+### Résultat du code
