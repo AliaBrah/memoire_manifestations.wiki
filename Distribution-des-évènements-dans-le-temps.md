@@ -70,10 +70,19 @@ Chaque barre représente un évènement du cycle de manifestations. Lorsque plus
 
 Nous avons aussi créé un [Format HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.html) interactif, sur lequel nous pouvons voir s'afficher les dates de chaque évènement.
 
-## Figure 2: Visualisation avec des points (ou bulles) par pays, type et date
+## Figure 2: Visualisation avec des points (ou bulles) par pays et date
 Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python peut être consulté [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
 
 Cette visualisation visent à mettre en évidence la chronologie des événements et la dynamique du cycle de manifestations.
 ### Résultat du code
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_pays_et_date.jpg)
+
+### Figure 3: Visualisation avec des points (ou bulles) par pays, type et date
+Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python peut être consulté [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
+
+Cette visualisation visent à mettre en la distribution des types d'évènements pendant le cycle de manifestations par pays. Nous avons un peu changé la catégorisation des évènements et les manifestations statique, c'est-à-dire les regroupements de personnes dans la rue ont été mis dans la même catégorie que les manifestations de rue.
+### Résultat du code
+Nous pouvons souligner grâce à cette visualisation de données que les évènements qui composent en majorité le cycle de solidarité en Suisse sont des meetings.
+
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_pays_type_et_date.jpg)
 
