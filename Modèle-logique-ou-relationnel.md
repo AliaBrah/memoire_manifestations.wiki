@@ -1,3 +1,4 @@
+# Conceptualisation explicite de la base de données
 Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/cycle_manifestation.db) que nous avons créée. Chaque puce indique une table dans la base de données, chaque propriété représente une variable et les relations qu'il y a entre les tables sont les clés étrangère et mise en gras "fk", qui signifie foreign key. Cette conceptualisation est ordonnée selon l'ordre alphabétique, qui est celui dans la base de données.
 
 * cause (_pk_cause_, nom)
