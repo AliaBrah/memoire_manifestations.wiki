@@ -126,3 +126,111 @@ Comme il y a 53 organisations et 33 évènements qui composent le graphe (notre 
 Les évènements sont en bleus et les organisations en saumon. Nous pouvons souligner ici l'implication de la Ligue marxiste révolutionnaire dans le cycle de manifestations en solidarité à Lip. De plus, les évènements qui ont rassemblé le plus d'organisations sont des manifestations de rue.
 
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Analyse%20de%20reseaux/graphe_biparti_E_O.png)
+
+Le graphe biparti, bien qu'il nous informe sur la tendance de l'implication des diverses organisations n'est pas assez précis. C'est pour cela que nous avons créé les deux prochaine figures.
+
+## Figure 2: Diagramme à barres inversé du nombre d'évènements où chaque organisation s'est rendue
+Cette visualisation de données a comme but de représenter le nombre d'évènements auxquels se sont rendues chaque organisation ou association.
+
+### Script python
+    import pandas as pd
+    import networkx as nx
+    import matplotlib.pyplot as plt
+    import numpy as np
+    import scipy.stats as stats
+    import seaborn as sns
+    from fanalysis.ca import CA 
+    from fanalysis.mca import MCA
+    import plotly.express as px
+    # Importation du fichier csv qui se trouve dans le même dossier que le notebook
+    df = pd.read_csv("../CSV/analyse_reseaux_association_evenement.csv")
+    # Nettoyer la colonne 'pays' en supprimant les espaces superflus et en convertissant en minuscule
+    df['pays'] = df['pays'].str.strip().str.title()
+    # Compter le nombre d'événements par organisation et pays
+    event_counts = df.groupby(['nom', 'pays'])['pk_evenement'].nunique().reset_index(name='event_count')
+
+    # Trier les organisations par le nombre d'événements auxquelles elles ont participé (du plus grand au plus petit)
+    org_event_count = event_counts.groupby('nom')['event_count'].sum().sort_values(ascending=True)
+
+    # Obtenir les pays uniques
+    pays = df['pays'].unique()
+
+    # Créer un dictionnaire pour colorier chaque pays
+    colors = sns.color_palette("Set2", len(pays))  # Choisir "Set2" ou une autre palette
+    country_colors = {
+        'France': '#7fafff',  # bleu
+        'Suisse': '#ff7f7f',  # rouge
+    }
+
+    # Créer une figure et un axe pour le graphique
+    fig, ax = plt.subplots(figsize=(12, 14))
+
+    # Définir la position de chaque organisation sur l'axe Y
+    org_positions = {org: idx for idx, org in enumerate(org_event_count.index)}
+
+    # Créer un compteur pour les événements sur l'axe X (ils seront séparés)
+    event_positions = {}
+
+    # Tracer les barres pour chaque organisation
+    for i, org in enumerate(org_event_count.index):
+        org_data = event_counts[event_counts['nom'] == org]
+    
+        # Initialiser le compteur d'événements pour cette organisation
+        event_positions[org] = 0
+
+        # Tracer les barres pour chaque pays pour une organisation donnée
+        for _, row in org_data.iterrows():
+            # Définir la position de l'événement sur l'axe X
+            x_pos = event_positions[org]
+        
+            # Tracer la barre pour l'événement
+            ax.barh(org_positions[org], row['event_count'], left=x_pos, color=country_colors[row['pays']])
+        
+            # Mettre à jour la position de l'événement sur l'axe X
+            event_positions[org] += row['event_count']  # Déplacement pour le prochain événement
+
+    # Ajouter les labels pour les organisations (axe Y)
+    ax.set_yticks(range(len(org_event_count.index)))
+    ax.set_yticklabels(org_event_count.index)
+
+    # Ajouter un titre et des étiquettes d'axes
+    ax.set_title("Nombre d'événements par organisation", fontsize=14)
+    ax.set_xlabel("Nombre d'événements", fontsize=11)
+    ax.set_ylabel("Organisations", fontsize=11)
+
+    # Ajouter une légende avec une seule entrée par pays
+    handles = [plt.Rectangle((0, 0), 1, 1, color=color) for color in country_colors.values()]
+    labels = list(country_colors.keys())
+    ax.legend(handles, labels, title="Pays")
+
+    # Optimiser la disposition pour les labels des organisations
+    plt.tight_layout()
+    plt.show()
+
+### Résultat du code
+
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Analyse%20de%20reseaux/diagramme_barre_nombre_E_O_1.png)
+
+Nous pouvons souligner que beaucoup d'organisations ont été présentes à seulement un évènement du cycle de manifestations. C'est pourquoi, nous allons nous concentrer avec la figure suivante sur celles qui se sont rendues à au moins deux évènements.
+
+## Figure 3: Diagramme à barres inversé du nombre d'évènements où chaque organisation s'est rendue (filtré)
+Pour cette visualisation, nous avons décidé de filtrer les organisations et d'additionner celle où la section biennoise du POP et du POP en général sous une seule catégorie.
+
+### Script python
+Pour cette visualisation j'ai ajouté au script de la figure 2 la fusion des deux organisations du POP ensemble:
+
+    # Fusionner les modalités "POP section Bienne" et "Parti ouvrier et populaire (POP)" en une seule organisation
+    df['nom'] = df['nom'].replace({
+        'POP section Bienne': 'Parti ouvrier et populaire POP',
+        'Parti ouvrier et populaire (POP)': 'Parti ouvrier et populaire POP'
+    })
+Ensuite j'ai ajouté le filtre qui sélectionne seulement les organisations présentent à au moins deux évènements:
+    # Filtrer les organisations qui sont allées à au moins 2 événements
+    org_event_count = org_event_count[org_event_count >= 2]
+
+### Résultat du code
+
+Cette visualisation est plus pertinente que la précédente, comme nous pouvons démontrer l'implication du comité de soutien Bienne-Jura-Neuchâtel, des syndiqués de la FTMH et du POP.
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Analyse%20de%20reseaux/diagramme_barre_nombre_E_O_2.png)
+
+
