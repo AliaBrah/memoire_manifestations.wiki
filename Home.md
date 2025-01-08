@@ -40,7 +40,7 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 ## Visualisation et analyse des données
 * [Distribution des évènements dans le temps](https://github.com/AliaBrah/memoire_manifestations/wiki/Distribution-des-évènements-dans-le-temps)
 * [Evolution des moyens d'action](https://github.com/AliaBrah/memoire_manifestations/wiki/Evolution-des-moyens-d'actions-collectives)
-* analyse de réseaux
+* [Analyse de réseaux](https://github.com/AliaBrah/memoire_manifestations/wiki/Analyse-de-réseaux)
 * représentation spatiale
 
 # Base de données Politische Aktivierungsereignisse in der Schweiz in den Jahren zwischen 1945 bis 1978
