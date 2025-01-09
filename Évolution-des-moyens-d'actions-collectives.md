@@ -34,11 +34,19 @@ Ce diagramme à barres à comme but de représenter les moyens d'action utilisé
 
 ### Résultat du code
 
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Moyen%20action/moyens_action_cycle.png)
+
 ## Figure 2: Création d'un diagramme à barres de la distribution des moyens d'action par évènement (mai à juin 1973)
 Cette deuxième visualisation a comme but représenter la première partie du cycle de manifestations, qui comprend la phase ascendante et la première phase de zénith du cycle.
 ### Script python
 ### Résultat du code
+
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Moyen%20action/moyens_actions_mai_juin.png)
+
 ## Figure 3: Création d'un diagramme à barres de la distribution des moyens d'action par évènement (août à octobre 1973)
 Cette troisième visualisation a comme but de représenter la deuxième phase du cycle de manifestations, qui comprend la deuxième phase de zénith et la phase descendante du cycle.
 ### Script python
 ### Résultat du code
+
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Moyen%20action/moyens_actions_aout_oct.png)
+
