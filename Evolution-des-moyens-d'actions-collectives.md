@@ -2,4 +2,23 @@ Cette page a comme but de détailler les étapes de nettoyage des données et de
 
 # Nettoyage des données
 
-Le nettoyage des données s'est fait grâce à la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/cycle_manifestation.db) créée pour cette recherche. Nous avons tout d'abord sélectionné les informations pertinentes pour la visualisation grâce à des requêtes SQL sur DBeaver
+Le nettoyage des données s'est fait grâce à la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/cycle_manifestation.db) créée pour cette recherche. Nous avons tout d'abord sélectionné les informations pertinentes pour la visualisation grâce à des requêtes SQL sur DBeaver.
+
+## Création d'une View comprenant tous les moyens d'action utilisés lors de chaque évènement
+
+Nous avons commencé par créer une View comprenant tous les moyens d'action collective utilisés à chaque évènement du cycle de manifestations en Suisse. Les variables sélectionnées sont les suivantes: clé primaire des évènements, nom de l'évènement, type de l'évènement, date, pays, clé primaire du moyen d'action, nom du moyen d'action.
+
+### Requête SQL pour créer la View "distribution_temps_moyens"
+    CREATE VIEW distribution_temps_moyens
+    AS
+    SELECT e.pk_evenement, e.nom as nom_evenement, e."type", e.date, l.pays, ma.pk_moyen_action,     ma.nom as nom_moyen
+    From moyen_action ma 
+    JOIN liaison_moyen_evenement lme 
+     ON ma.pk_moyen_action = lme.fk_moyen_action 
+    JOIN evenement e 
+     ON e.pk_evenement = lme.fk_evenement
+    JOIN lieu l 
+     ON l.pk_lieu = e.fk_lieu_debut
+    WHERE l.pays = 'Suisse'
+    ORDER BY e.pk_evenement;
+Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_temps_evenements.csv) qui sera utilisé pour effectuer les visualisations de données.
