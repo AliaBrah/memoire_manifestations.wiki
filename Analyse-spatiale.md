@@ -33,9 +33,10 @@ Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://
 
 Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
-Figure 1: Création d'une carte interactive statique représentant tous les évènements du cycle de manifestations
+## Figure 1: Création d'une carte interactive statique représentant tous les évènements du cycle de manifestations
+
 Cette carte a comme but de représenter spatialement les évènements du cycle de manifestations. Elle permet entre autre de démontrer que le cycle de manifestation est concentré en Suisse dans l'arc jurassien. De plus, elle permet d'avoir des informations sur le lieu exacte lorsqu'il est renseigné, la date et le nom de la manifestation.
-# Script python
+### Script python
     import pandas as pd
     import folium
     from folium.plugins import MarkerCluster
