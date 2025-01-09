@@ -234,4 +234,15 @@ Ensuite j'ai ajouté le filtre qui sélectionne seulement les organisations pré
 Cette visualisation est plus pertinente que la précédente, comme nous pouvons démontrer l'implication du comité de soutien Bienne-Jura-Neuchâtel, des syndiqués de la FTMH et du POP.
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Analyse%20de%20reseaux/diagramme_barre_nombre_E_O_2.png)
 
+Figure 4: Graphique de dispersion par pays, date et organisation
 
+Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python peut être consulté [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Participation_organisations.ipynb).
+
+Cette visualisation visent à mettre en l'implication la chronologie des organisations lors du cycle de manifestations.
+
+### Résultat du code avec les étiquettes des organisations
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_organisation_pays_et_date_with_names.jpg)
+### Résultat du code sans les étiquettes des organisations
+Cette visualisation nous permet de voir en détail la précédente
+
+![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_organisation_pays_et_date.jpg)
