@@ -35,7 +35,7 @@ Le script python qui regroupe la visualisation de données produites pour le tra
 
 ## Figure 1: Création d'une carte interactive statique représentant tous les évènements du cycle de manifestations
 
-Cette carte a comme but de représenter spatialement les évènements du cycle de manifestations. Elle permet entre autre de démontrer que le cycle de manifestation est concentré en Suisse dans l'arc jurassien. De plus, elle permet d'avoir des informations sur le lieu exacte lorsqu'il est renseigné, la date et le nom de la manifestation.
+Cette carte a comme but de représenter spatialement les évènements du cycle de manifestations. Elle permet entre autre de démontrer que le cycle de manifestations est concentré en Suisse dans l'arc jurassien. De plus, elle permet d'avoir des informations sur le lieu exacte lorsqu'il est renseigné, la date et le nom de la manifestation.
 ### Script python
     import pandas as pd
     import folium
@@ -60,3 +60,63 @@ Cette carte a comme but de représenter spatialement les évènements du cycle d
     # Enregistrer la carte dans un fichier HTML
     m.save('carte_evenements.html')
 
+### Résultat du code
+Comme cette carte est animée, nous l'avons sauvegardée en fichier HTML.
+
+## Figure 2: Création d'une carte interactive et dynamique représentant tous les évènements du cycle de manifestations
+Cette carte animée représente dans le temps le cycle de manifestation. Nous pouvons grâce à cette visualisation de données démontrer les deux phases de zénith du cycle de manifestations.
+
+### Script python
+    import pandas as pd
+    import folium
+    from folium.plugins import MarkerCluster
+    from folium.plugins import TimestampedGeoJson
+    import pydeck as pdk    
+    #Créer une carte centrée sur l'Arc jurassien et la Suisse
+    m = folium.Map(location=[46.8, 7.5], zoom_start=8)
+
+    # Préparer les données GeoJSON pour TimeDimension
+    features = []
+    for _, row in df.iterrows():
+        # Formater le nombre de personnes (si défini)
+        nombre_personnes = f"<br>Nombre de personnes: {row['nombre_personnes']}" if pd.notna(row['nombre_personnes']) else ""
+    
+        feature = {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [row["longitude"], row["latitude"]]
+            },
+            "properties": {
+                "time": row["date"].isoformat(),
+                "popup": f"{row['nom_evenement']}<br>Date: {row['date'].strftime('%Y-%m-%d')}{nombre_personnes}",
+                "style": {
+                    "color": "blue",  # Utiliser une couleur par défaut pour tous les points
+                    "radius": 6
+                }
+            }
+        }
+        features.append(feature)
+
+    geojson = {
+        "type": "FeatureCollection",
+        "features": features
+    }
+
+    # Ajouter les données GeoJSON animées avec TimestampedGeoJson
+    TimestampedGeoJson(
+        data=geojson,
+        period="P1D",  # Intervalle entre les étapes (1 jour ici)
+        add_last_point=True,
+        auto_play=True,
+        loop=False,
+        max_speed=1,
+        loop_button=True,
+        date_options="YYYY-MM-DD",
+        time_slider_drag_update=True
+    ).add_to(m)
+    # Enregistrer la carte dans un fichier HTML
+    m.save('carte_evenements_animée_sans_legende.html')
+
+### Résultat du code
+Comme cette carte est animée, nous l'avons sauvegardée en fichier HTML.
