@@ -9,7 +9,8 @@ Le nettoyage des données s'est fait grâce à la [base de données](https://git
 Nous avons commencé par créer une View comprenant les données géographique de chaque évènement.
 Les variables sélectionnées sont les suivantes: clé primaire des évènements, nom de l'évènement,  date, nom du lieu, la ville, le pays, la latitude, la longitude.
 
-Requête SQL pour créer la View "distribution_temps_moyens"
+### Requête SQL pour créer la View "analyse_spatiale"
+
     CREATE VIEW analyse_spatiale
     AS
     SELECT e.pk_evenement, e.nom as nom_evenement, e.date, l.nom as nom_lieu, l.ville, l.pays,     l.latitude ,l.longitude 
