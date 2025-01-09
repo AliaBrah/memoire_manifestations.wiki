@@ -39,7 +39,7 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 
 ## Nettoyage et visualisation des données
 * [Analyse spatiale](https://github.com/AliaBrah/memoire_manifestations/wiki/Analyse-spatiale)
-* [Analyse de réseaux](https://github.com/AliaBrah/memoire_manifestations/wiki/Analyse-de-réseaux)
+* [Analyse de réseaux et implication des organisations](https://github.com/AliaBrah/memoire_manifestations/wiki/Analyse-de-réseaux-et-implication-des-organisations)
 * [Distribution des évènements dans le temps](https://github.com/AliaBrah/memoire_manifestations/wiki/Distribution-des-évènements-dans-le-temps)
 * [Évolution des moyens d'action](https://github.com/AliaBrah/memoire_manifestations/wiki/Évolution-des-moyens-d'actions-collectives)
 
