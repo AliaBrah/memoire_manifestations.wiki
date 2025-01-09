@@ -114,6 +114,7 @@ Ce diagramme à barres à comme but de représenter les moyens d'action utilisé
 Cette deuxième visualisation a comme but représenter la première partie du cycle de manifestations, qui comprend la phase ascendante et la première phase de zénith du cycle.
 ### Script python
 Nous avons repris le script de la figure 1. Nous avons seulement changé les bornes chronologiques, fixées de mai à fin juin:
+
     # Filtrer les événements entre mai et juin 1973
     df_filtered = df[(df['date'] >= pd.to_datetime('1973-05-01')) & (df['date'] <= pd.to_datetime('1973-06-30'))]
 
@@ -125,6 +126,7 @@ Nous avons repris le script de la figure 1. Nous avons seulement changé les bor
 Cette troisième visualisation a comme but de représenter la deuxième phase du cycle de manifestations, qui comprend la deuxième phase de zénith et la phase descendante du cycle.
 ### Script python
 Nous avons repris le script de la figure 1. Nous avons seulement changé les bornes chronologiques, fixées de début juillet à fin octobre:
+
     df_filtered = df[(df['date'] >= pd.to_datetime('1973-07-01')) & (df['date'] <= pd.to_datetime('1973-11-30'))]
 
 ### Résultat du code
