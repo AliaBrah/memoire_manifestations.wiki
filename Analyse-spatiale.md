@@ -23,15 +23,16 @@ Les variables sélectionnées sont les suivantes: clé primaire des évènements
 
 Nous avons supprimé certains évènements qui sont certes des jalons importants qui expliquent le cycle de manifestations, mais qui ne sont pas des évènements de contestation. Les évènements supprimés sont les suivants:
 
-pk_evenement: 9, nom: début de l'occupation de l'usine
-pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
-pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
-Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_temps_evenements.csv) qui sera utilisé pour effectuer la visualisation de données.
+* pk_evenement: 9, nom: début de l'occupation de l'usine
+* pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
+* pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
+
+Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_spatiale.csv) qui sera utilisé pour effectuer la visualisation de données.
 
 
 # Visualisation des données
 
-Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui regroupe les visualisations de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Analyse_spatiale.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'une carte interactive statique représentant tous les évènements du cycle de manifestations
 
@@ -61,7 +62,7 @@ Cette carte a comme but de représenter spatialement les évènements du cycle d
     m.save('carte_evenements.html')
 
 ### Résultat du code
-Comme cette carte est animée, nous l'avons sauvegardée en fichier HTML.
+Comme cette carte est animée, nous l'avons sauvegardée en [Fichier HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20spatiale/carte_evenements_interactive_statique.html).
 
 ## Figure 2: Création d'une carte interactive et dynamique représentant tous les évènements du cycle de manifestations
 Cette carte animée représente dans le temps le cycle de manifestation. Nous pouvons grâce à cette visualisation de données démontrer les deux phases de zénith du cycle de manifestations.
@@ -119,4 +120,4 @@ Cette carte animée représente dans le temps le cycle de manifestation. Nous po
     m.save('carte_evenements_animée_sans_legende.html')
 
 ### Résultat du code
-Comme cette carte est animée, nous l'avons sauvegardée en fichier HTML.
+Comme cette carte est animée, nous l'avons sauvegardée en [fichier HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20spatiale/carte_evenements_interactive_statique.html).
