@@ -13,7 +13,7 @@ Les variables sélectionnées sont les suivantes: clé primaire des évènements
 
     CREATE VIEW analyse_spatiale
     AS
-    SELECT e.pk_evenement, e.nom as nom_evenement, nombre_personnes, e.date, l.nom as nom_lieu, l.ville, l.pays,     l.latitude ,l.longitude 
+    SELECT e.pk_evenement, e.nom as nom_evenement, nombre_personnes, e.date, l.nom as nom_lieu, l.ville, l.pays, l.latitude ,l.longitude 
     From evenement e 
     JOIN lieu l 
     ON l.pk_lieu = e.fk_lieu_debut
