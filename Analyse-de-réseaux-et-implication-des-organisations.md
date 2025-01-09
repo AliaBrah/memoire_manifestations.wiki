@@ -41,9 +41,10 @@ Nous avons commencé par créer une View comprenant toutes les organisations ou 
 
 Nous avons supprimé certains évènements qui sont certes des jalons importants qui expliquent le cycle de manifestations, mais qui ne sont pas des évènements de contestation. Les évènements supprimés sont les suivants:
 
-pk_evenement: 9, nom: début de l'occupation de l'usine
-pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
-pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
+* pk_evenement: 9, nom: début de l'occupation de l'usine
+* pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
+* pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
+
 Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_reseaux_association_evenement.csv) qui sera utilisé pour effectuer les visualisations de données.
 
 # Visualisation des données
