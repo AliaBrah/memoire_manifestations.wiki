@@ -27,3 +27,35 @@ pk_evenement: 9, nom: début de l'occupation de l'usine
 pk_evenement: 19, nom: intervention de la police et évacuation de l'usine
 pk_evenement: 31, nom: refus du plan Giraud par les ouvrier-ère-s de Lip
 Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_temps_evenements.csv) qui sera utilisé pour effectuer la visualisation de données.
+
+
+# Visualisation des données
+
+Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+
+Figure 1: Création d'une carte interactive statique représentant tous les évènements du cycle de manifestations
+Cette carte a comme but de représenter spatialement les évènements du cycle de manifestations. Elle permet entre autre de démontrer que le cycle de manifestation est concentré en Suisse dans l'arc jurassien. De plus, elle permet d'avoir des informations sur le lieu exacte lorsqu'il est renseigné, la date et le nom de la manifestation.
+# Script python
+    import pandas as pd
+    import folium
+    from folium.plugins import MarkerCluster
+    import pydeck as pdk
+    # Charger le fichier CSV
+    df = pd.read_csv('../CSV/analyse_spatiale.csv')
+    # Convertir les colonnes de date
+    df['date'] = pd.to_datetime(df['date'])
+    # Créer une carte centrée sur l'Arc jurassien et la Suisse
+    m = folium.Map(location=[46.8, 7.5], zoom_start=8)  # Coordonnées approximatives pour la Suisse
+    # Créer un cluster de marqueurs
+    marker_cluster = MarkerCluster().add_to(m)
+    # Ajouter des marqueurs pour chaque événement 
+    for idx, row in df.iterrows():
+        folium.Marker(
+            location=[row['latitude'], row['longitude']],
+            popup=f"{row['nom_evenement']}<br>Date: {row['date']}",
+            icon=folium.Icon(color='blue')
+        ).add_to(marker_cluster)
+
+    # Enregistrer la carte dans un fichier HTML
+    m.save('carte_evenements.html')
+
