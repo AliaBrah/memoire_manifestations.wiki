@@ -1,4 +1,4 @@
-Cette page a comme but de détailler les étapes de nettoyage des données et de la création des visualisations de données utilisées pour représenter l'évolution des moyens d'actions collective lors du cycle de manifestations.
+Cette page a comme but de détailler les étapes de nettoyage des données et de la création des visualisations de données utilisées pour représenter l'évolution des moyens d'action collective lors du cycle de manifestations.
 
 # Nettoyage des données
 
