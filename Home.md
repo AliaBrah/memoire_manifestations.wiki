@@ -41,7 +41,7 @@ Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mou
 * [Analyse spatiale](https://github.com/AliaBrah/memoire_manifestations/wiki/Analyse-spatiale)
 * [Analyse de réseaux et implication des organisations](https://github.com/AliaBrah/memoire_manifestations/wiki/Analyse-de-réseaux-et-implication-des-organisations)
 * [Distribution des évènements dans le temps](https://github.com/AliaBrah/memoire_manifestations/wiki/Distribution-des-évènements-dans-le-temps)
-* [Évolution des moyens d'action](https://github.com/AliaBrah/memoire_manifestations/wiki/Évolution-des-moyens-d'actions-collectives)
+* [Évolution des moyens d'action](https://github.com/AliaBrah/memoire_manifestations/wiki/Évolution-des-moyens-d'action-collective)
 
 # Base de données Politische Aktivierungsereignisse in der Schweiz in den Jahren zwischen 1945 bis 1978
 Cette base de données intitulée **[Politische Aktivierungsereignisse in der Schweiz in den Jahren zwischen 1945 bis 1978](https://www.swissubase.ch/en/catalogue/studies/370/latest/datasets/14/32/overview)** est publiée en 1997. Elle est le résultat d'une recherche dirigée par Hanspeter Kriesi pour l'Institut de sociologie de l'Université de Zürich. Elle a été développée dans le cadre de la recherche "Der aktive Bürger I", qui s'est intéressée aux activités politiques des citoyen.ne.s suisses entre **1945 et 1978**. Par activités politiques, il est compris les actions conventionnelles, comme les initiatives, les pétitions,... et aussi les actions non-conventionnelles, comme les manifestations de rues, les boycotts...
