@@ -1,30 +1,30 @@
 # Travail de Master en histoire contemporaine Université de Neuchâtel automne 2024-2025 : La gauche suisse à l’épreuve de l’affaire Lip : analyse du cycle de manifestations en solidarité aux Lip (mai – octobre 1973)
-Ces pages Github on comme but d'être le support de la conceptualisation et du développement de la création et de l'utilisation de différentes bases de données sur lesquelles s'appuie l'analyse du travail de Master écrit par Alia Brahmi et codirigé par Mme Kristina Schulz professeure ordinaire à l'Université de Neuchâtel spécialiste en histoire contemporaine et M. Francesco Beretta chargé d'enseignement à l'Université de Neuchâtel et spécialiste d’histoire de l’inquisition romaine et d’histoire des sciences à l’époque moderne.
+Ces pages Github on comme but d'être le support de la conceptualisation, du développement, de la création et de l'utilisation de différentes bases de données sur lesquelles s'appuie l'analyse du travail de Master. Cette recherche est rédigée par Alia Brahmi sous la codirection de Mme Kristina Schulz professeure ordinaire à l'Université de Neuchâtel spécialiste en histoire contemporaine et M. Francesco Beretta chargé d'enseignement à l'Université de Neuchâtel et spécialiste d’histoire de l’inquisition romaine, d’histoire des sciences à l’époque moderne et de la méthodologie numérique en sciences historiques.
 
-Dans le cadre de ce travail nous avons créé une base de données contenant les informations sur l'objet de recherche suivant: le cycle de manifestations se déroulant en Suisse, organisé en solidarité au personnel de Lip Besançon de mai à octobre 1973. Le développement des questionnements et de la conceptualisation de cette base sont décrits ci-dessous. De plus, j'ai utilisé deux autres bases de données déjà disponibles provenants d'études menées sur les évènements de protestation politique en Suisse. À elles deux elles couvrent la période allant de 1945 à 2011, ce qui permet d'inscrire mon sujet d'étude dans une perspective macrohistorique. La manière dont ces deux bases ont été utilisées est détaillée ci-dessous.
+Dans le cadre de ce travail nous avons créé une base de données contenant les informations sur l'objet de recherche suivant: le cycle de manifestations se déroulant en Suisse, organisé en solidarité au personnel de Lip Besançon de mai à octobre 1973. Le développement des questionnements et de la conceptualisation de cette base sont décrits ci-dessous. De plus, nous avons utilisé de deux autres bases de données déjà disponibles provenants d'études menées sur les évènements de protestation politique en Suisse. À elles deux elles couvrent la période allant de 1945 à 2011, ce qui permet d'inscrire le sujet d'étude dans une perspective macro-historique. La manière dont ces deux bases ont été utilisées est détaillée ci-dessous.
 
 # But du projet de recherche
-Ce travail de Master a comme but d'analyser au plus près des évènements un cycle de manifestations se déroulant en Suisse entre mai 1973 et octobre 1973. Les évènements qui composent le cycle ont comme but d'exprimer la solidarité à la grève des ouvrier.ère.s sur horlogerie  de l'usine Lip à Besançon.
+Ce travail de Master a comme but d'analyser au plus près des évènements un cycle de manifestations se déroulant en Suisse entre mai 1973 et octobre 1973. Les évènements qui composent le cycle ont comme but d'exprimer la solidarité à la grève des ouvrier·ère·s sur horlogerie  de l'usine Lip à Besançon.
 
 # Problématique générale
 
-Comment le cycle de manifestations en solidarité avec les ouvrier.ère.s de l'usine Lip en 1973 révèle-t-il les enjeux de la gauche en Suisse, et comment ces manifestations s'inscrivent-elles dans une dynamique plus large des contestations sociales post-Mai 68 ?
+Comment le cycle de manifestations en solidarité avec les ouvrier·ère·s de l'usine Lip en 1973 révèle-t-il les enjeux de la gauche en Suisse, et comment ces manifestations s'inscrivent-elles dans une dynamique plus large des contestations sociales post-Mai 68 ?
 
 ## Questions sous-jacentes :
 
 ### Contexte historique:
 
-Pourquoi le mouvement des ouvrier.ère.s de Lip a-t-il trouvé une résonance en Suisse ?
+Pourquoi le mouvement des ouvrier·ère·s de Lip a-t-il trouvé une résonance en Suisse ?
 
 ### Tensions au sein de la gauche helvétique:
 
-Quelles tensions spécifiques existent entre les différents courants de gauche ? Comment se manifestent-elles dans l'organisation des manifestations ?
+Quelles tensions spécifiques existent-ils entre les différents courants de gauche ? Comment se manifestent-elles dans l'organisation des manifestations ?
 
 ### Chronologie et évolution:
 
-Comment le paysage du répertoire d’action évolue-t-il de mai à octobre ? Y a-t-il des changements dans l'organisation, les participants, ou les revendications ?
+Comment le paysage du répertoire d’action collective évolue-t-il de mai à octobre ? Y a-t-il des changements dans l'organisation, les participant·e·s, ou les revendications ?
 
-### Dimensions plus larges:
+### Dimension plus large:
 
 Comment ce cycle de protestation s'inscrit-il dans l'histoire plus vaste des mouvements sociaux en Suisse et en Europe durant cette période ?
 
