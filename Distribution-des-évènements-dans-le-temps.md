@@ -24,11 +24,11 @@ Nous avons supprimé certains évènements qui sont certes des jalons importants
 
 Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_temps_evenements.csv) qui sera utilisé pour effectuer la visualisation de données.
 # Visualisation des données
-Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisés grâce à l'aide de l'IA, ici ChatGPT.
 
-## Figure 1: Création d'un diagramme à barre de distribution temporelle des évènements
+## Figure 1: Création d'un diagramme à barres de distribution temporelle des évènements
 
-Ce diagramme à barres à comme but de représenter la distribution des évènements du cycle de manifestations en solidarité au personnel de Lip entre mai 1973 et octobre 1973. Ces deux bornes chronologiques sont le début du cycle de solidarité en Suisse avec la première manifestation de rue en Suisse le 18 mai 1973 et l'autre borne est le dernier évènement en solidarité que nous avons trouvé en Suisse, c'est-à-dire un film-meeting organisé le 25 octobre 1973.
+Ce diagramme à barres à comme but de représenter la distribution des évènements du cycle de manifestations en solidarité au personnel de Lip entre mai 1973 et octobre 1973. Ces deux bornes chronologiques sont le début du cycle de solidarité en Suisse avec la première manifestation de rue en Suisse le 18 mai 1973 et la seconde est le dernier évènement en solidarité que nous avons trouvé en Suisse, c'est-à-dire un film-meeting organisé le 25 octobre 1973.
 
 ### Script python
     import pandas as pd
@@ -64,23 +64,23 @@ Ce diagramme à barres à comme but de représenter la distribution des évènem
         legend_title="Pays"
     )
 ### Résultat du code
-Chaque barre représente un évènement du cycle de manifestations. Lorsque plusieurs barres sont empilées, cela signifie qu'il y a eu plusieurs évènements le même jour, par exemple le 18 mai 1973. Nous avons représenté les évènements qui se passent en France, car ils influencent la dynamique du cycle de solidarité en Suisse.
+Chaque barre représente un évènement du cycle de manifestations. Lorsque plusieurs barres sont empilées, cela signifie qu'il y a eu plusieurs évènements le même jour, comme par exemple le 18 mai 1973. Les évènements en France ont été sélectionné par rapport à l'influencent qu'ils ont sur le cycle de manifestations en Suisse.
  
 ![dist](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.png)
 
-Nous avons aussi créé un [Format HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.html) interactif, sur lequel nous pouvons voir s'afficher les dates de chaque évènement.
+Nous avons aussi créé un [format HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20temporelle/distribution_evenements_jour_pays.html) interactif, sur lequel nous pouvons voir s'afficher les dates de chaque évènement.
 
 ## Figure 2: Graphique de dispersion par pays et date
-Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python peut être consulté [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
+Cette visualisation de données a été créée par Francesco Beretta. Elle propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
 
-Cette visualisation visent à mettre en évidence la chronologie des événements et la dynamique du cycle de manifestations.
+Cette visualisation visent à mettre en évidence la chronologie des évènements et la dynamique du cycle de manifestations.
 ### Résultat du code
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_pays_et_date.jpg)
 
 ### Figure 3: Graphique de dispersion par pays, type et date
-Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python peut être consulté [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
+Cette visualisation de données a été créée par Francesco Beretta. Elle propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
 
-Cette visualisation visent à mettre en la distribution des types d'évènements pendant le cycle de manifestations par pays. Nous avons un peu changé la catégorisation des évènements et les manifestations statique, c'est-à-dire les regroupements de personnes dans la rue ont été mis dans la même catégorie que les manifestations de rue.
+Cette visualisation vise à mettre en lumière la distribution des types d'évènements par pays. Nous avons la catégorisation des évènements. C'est-à-dire que les manifestations statiques (regroupements de personnes dans la rue), ont été mis dans la même catégorie que les manifestations de rue.
 ### Résultat du code
 Nous pouvons souligner grâce à cette visualisation de données que les évènements qui composent en majorité le cycle de solidarité en Suisse sont des meetings.
 
