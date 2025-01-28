@@ -24,7 +24,7 @@ Nous avons supprimé certains évènements qui sont certes des jalons importants
 
 Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/CSV/analyse_temps_evenements.csv) qui sera utilisé pour effectuer la visualisation de données.
 # Visualisation des données
-Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Distribution_temporelle.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un diagramme à barre de distribution temporelle des évènements
 
