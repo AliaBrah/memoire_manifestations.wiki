@@ -4,9 +4,9 @@ Cette page a comme but de détailler les étapes de nettoyage des données et de
 
 Le nettoyage des données s'est fait grâce à la [base de données](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Base_donnees/cycle_manifestation.db) créée pour cette recherche. Nous avons tout d'abord sélectionné les informations pertinentes pour la visualisation grâce à des requêtes SQL sur DBeaver.
 
-## Création d'une View comprenant les données géographique de chaque évènement
+## Création d'une View comprenant les données géographiques de chaque évènement
 
-Nous avons commencé par créer une View comprenant les données géographique de chaque évènement.
+Nous avons commencé par créer une View comprenant les données géographiques de chaque évènement.
 Les variables sélectionnées sont les suivantes: clé primaire des évènements, nom de l'évènement, nombre de personnes à l'évènement, date, le type d'évènement, nom du lieu, la ville, le pays, la latitude, la longitude.
 
 ### Requête SQL pour créer la View "analyse_spatiale"
@@ -36,7 +36,7 @@ Le script python qui regroupe les visualisations de données produites pour le t
 
 ## Figure 1: Création d'une carte interactive statique représentant tous les évènements du cycle de manifestations
 
-Cette carte a comme but de représenter spatialement les évènements du cycle de manifestations. Elle permet entre autre de démontrer que le cycle de manifestations est concentré en Suisse dans l'arc jurassien. De plus, elle permet d'avoir des informations sur le lieu exacte lorsqu'il est renseigné, la date et le nom de la manifestation.
+Cette carte a comme but de représenter spatialement les évènements du cycle de manifestations. Elle permet entre autres de démontrer que le cycle de manifestations est concentré en Suisse dans l'arc jurassien. De plus, elle permet d'avoir des informations sur le lieu exact lorsqu'il est renseigné, la date et le nom de la manifestation.
 ### Script python
     import pandas as pd
     import folium
@@ -65,7 +65,7 @@ Cette carte a comme but de représenter spatialement les évènements du cycle d
 Comme cette carte est animée, nous l'avons sauvegardée en [Fichier HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20spatiale/carte_evenements_interactive_statique.html).
 
 ## Figure 2: Création d'une carte interactive et dynamique représentant tous les évènements du cycle de manifestations
-Cette carte animée représente dans le temps le cycle de manifestation. Nous pouvons grâce à cette visualisation de données démontrer les deux phases de zénith du cycle de manifestations.
+Cette carte animée représente dans le temps le cycle de manifestation. Nous pouvons grâce à cette visualisation de données montrer les deux phases de zénith du cycle de manifestations.
 
 ### Script python
     import pandas as pd
