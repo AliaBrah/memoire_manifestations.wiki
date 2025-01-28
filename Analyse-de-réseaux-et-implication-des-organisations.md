@@ -1,4 +1,4 @@
-Cette page a comme but de détailler les étapes de nettoyage des données et de la création des visualisations de données utilisées pour analyser les réseaux qui se sont tissés lors du cycle de manifestations et l'implication de chaque organisation.
+Cette page a comme but de détailler les étapes de nettoyage des données et la création des visualisations de données utilisées pour analyser les réseaux qui se sont tissés lors du cycle de manifestations et l'implication de chaque organisation.
 
 # Nettoyage des données
 
