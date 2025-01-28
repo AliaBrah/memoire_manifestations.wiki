@@ -25,7 +25,7 @@ Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://
 
 # Visualisation des données
 
-Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Analyse_moyens_action.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Analyse_moyens_action.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un diagramme à barres de la distribution des moyens d'action par évènement (cycle entier en Suisse)
 
