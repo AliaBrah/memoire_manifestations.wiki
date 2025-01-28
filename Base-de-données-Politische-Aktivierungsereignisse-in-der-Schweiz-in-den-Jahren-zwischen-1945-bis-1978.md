@@ -15,12 +15,12 @@ Comme la base de données possède une grande quantité d'informations, notammen
 * clé primaire de la forme : 33, nom de la forme: Grève classique (moins d'un jour)
 * clé primaire de la forme : 50, nom de la forme: Sit-in
 
-Ces modalités reprennent exactement celle de la base de données, les noms des formes d'actions ont juste été traduite de l'allemand au français.
+Ces modalités reprennent exactement celle de la base de données, les noms des formes d'actions ont juste été traduites de l'allemand au français.
 
-Nous avons décidé de choisir ces modalités, car les évènements sur la voie publique répondent à la même catégorie que les évènements composants l'objet principal de la recherche. Nous avons aussi sélectionné les grèves, comme notre analyse concerne l'histoire ouvrière et est particulièrement liée aux vagues de grèves. De plus, nous avons décidé de prendre le Sit-in, comme c'est une action qui se déroule dans l'espace public.
+Nous avons décidé de choisir ces modalités, car les évènements sur la voie publique répondent à la même catégorie que les évènements composants l'objet principal de la recherche. Nous avons aussi sélectionné les grèves, comme notre analyse concerne l'histoire ouvrière. De plus, nous avons décidé de prendre le Sit-in, comme c'est une action qui se déroule dans l'espace public.
 
 ## Création d'une nouvelle table de correspondance et nettoyage
-Après avoir sélectionné les modalités qui nous intéressent nous avons créé une table avec celles-ci, que nous avons lié à la table de la base de données principale. grâce à cela, nous avons créé une View qui regroupe d'occurrences des modalités sélectionnés par année et qui calcul le pourcentage de la proportion d'un type d'évènements lors d'une année. Cette dernière variable n'a pour finir pas été utilisée lors de la phase de visualisation.
+Après avoir sélectionné les modalités qui nous intéressent nous avons créé une table avec celles-ci. Cette table a été liée à la table de la base de données principale. grâce à cela, nous avons créé une View qui regroupe toutes les occurrences des modalités sélectionnés par année et qui calcul le pourcentage de la proportion d'un type d'évènements lors d'une année. Cette dernière variable n'a pour finir pas été utilisée lors de la phase de visualisation.
 ### Requête SQL pour créer la View "analyse_distribution_eve"
 
     -- analyse_distribution_eve source
@@ -56,7 +56,7 @@ Après avoir sélectionné les modalités qui nous intéressent nous avons cré�
      i.ajahr, 
      t.nom_forme_action;
 
-Nous avons exporté cette View en [fichiers CSV](https://github.com/AliaBrah/memoire_manifestations/tree/main/analyse_base_45_78/CSV), qui sont utilisés pour créer les deux visualisations ci-dessous.
+Nous avons exporté cette View en [fichiers CSV](https://github.com/AliaBrah/memoire_manifestations/tree/main/analyse_base_45_78/CSV), qui est utilisée pour créer les deux visualisations ci-dessous.
 
 # Visualisation des données
 Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Python/script_base_45_78.ipynb). Tous les codes python ont été réalisés grâce à l'aide de l'IA, ici ChatGPT.
