@@ -1,4 +1,4 @@
-Cette page a comme but de détailler les étapes de nettoyage des données et de la création des visualisations de données utilisées pour représenter la distribution des évènements qui composent le cycle de manifestations dans le temps.
+Cette page a comme but de détailler les étapes de nettoyage des données et la création des visualisations de données utilisées pour représenter la distribution des évènements qui composent le cycle de manifestations dans le temps.
 
 # Nettoyage des données
 
