@@ -49,7 +49,7 @@ Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://
 
 # Visualisation des données
 
-Le script python qui regroupe la visualisation de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Analyse_%20reseaux_ev_org.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Analyse_%20reseaux_ev_org.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un graphe biparti des évènements et des organisations
 Ce graphe a pour but de démontrer les liens qui existent entre les organisations et les évènements. Pour cela nous avons fait un graphe où les noeuds sont divisé en deux catégories: les évènements et les organisations. Dans un graphe biparti les arêtes relient seulement des noeuds de catégorie différentes, donc ici chaque organisation est liée avec un évènements ou plusieurs et inversement.
