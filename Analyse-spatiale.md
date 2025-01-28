@@ -62,7 +62,7 @@ Cette carte a comme but de représenter spatialement les évènements du cycle d
     m.save('carte_evenements.html')
 
 ### Résultat du code
-Comme cette carte est animée, nous l'avons sauvegardée en [Fichier HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20spatiale/carte_evenements_interactive_statique.html).
+Comme cette carte est animée, nous l'avons sauvegardée en [fichier HTML](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Distribution%20spatiale/carte_evenements_interactive_statique.html).
 
 ## Figure 2: Création d'une carte interactive et dynamique représentant tous les évènements du cycle de manifestations
 Cette carte animée représente dans le temps le cycle de manifestation. Nous pouvons grâce à cette visualisation de données montrer les deux phases de zénith du cycle de manifestations.
