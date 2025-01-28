@@ -6,7 +6,7 @@ Le nettoyage des données s'est fait grâce à la [base de données](https://git
 
 ## Création d'une View comprenant tous les évènements du cycle
 
-Nous avons commencé par créer une View qui regroupe tous les évènements du cycle de manifestations, leur date et le pays dans lequel l'évènement s'est déroulé.
+Nous avons commencé par créer une View qui regroupe tous les évènements du cycle de manifestations. Les variables sélectionnées sont les suivantes:clé primaire de l'évènement, le nom de l'évènement, la date, le pays.
 
 ### Requête SQL pour créer la View "distribution_temps_evenements"
     CREATE VIEW distribution_temps_evenements
