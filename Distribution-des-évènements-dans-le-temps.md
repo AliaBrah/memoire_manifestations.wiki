@@ -77,7 +77,7 @@ Cette visualisation visent à mettre en évidence la chronologie des évènement
 ### Résultat du code
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_pays_et_date.jpg)
 
-### Figure 3: Graphique de dispersion par pays, type et date
+## Figure 3: Graphique de dispersion par pays, type et date
 Cette visualisation de données a été créée par Francesco Beretta. Elle propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Analyse_moyens_action.ipynb).
 
 Cette visualisation vise à mettre en lumière la distribution des types d'évènements par pays. Nous avons la catégorisation des évènements. C'est-à-dire que les manifestations statiques (regroupements de personnes dans la rue), ont été mis dans la même catégorie que les manifestations de rue.
