@@ -59,7 +59,7 @@ Après avoir sélectionné les modalités qui nous intéressent nous avons cré�
 Nous avons exporté cette View en [fichiers CSV](https://github.com/AliaBrah/memoire_manifestations/tree/main/analyse_base_45_78/CSV), qui est utilisée pour créer les deux visualisations ci-dessous.
 
 # Visualisation des données
-Le script python qui regroupe les deux visualisations de données produites pour le travail de Master est à retrouver [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Python/script_base_45_78.ipynb). Tous les codes python ont été réalisés grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Python/script_base_45_78.ipynb). Tous les codes python ont été réalisés grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un diagramme à barres
 Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
@@ -102,11 +102,12 @@ Distribution des évènements regroupés par tranche de 5 ans de 1945 à 1978.
     plt.show()
 
 ### Résultat du code
-Cette visualisation de données permet d'inscrire le cycle de manifestations que nous étudions dans une perspective macrohostorique. C'est-à-dire que nous pouvons souligner qu'il y a une vague de contestations lors de la fin de la Seconde Guerre mondiale. Les manifestations de rue et les grèves cessent lors des Trente Glorieuses, période de haute conjoncture. Dès 1970, il y a de nouveau une vague de contestations politiques et donc le cycle de manifestations en solidarité à la grève ouvrière à Besançon fait partie d'une vague plus grande d'évènements.
 ![Diagramme à barres distributions des évènements par tranche de 5 ans de 1945 à 1978](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_45_78/Visualisation/distribution_evenements_45_78.png)
 
+Cette visualisation de données permet d'inscrire le cycle de manifestations que nous étudions dans une perspective macro-historique. C'est-à-dire que les manifestations de rue et les grèves cessent lors des Trente Glorieuses, période de haute conjoncture. Dès 1970, il y a de nouveau une vague de contestations politiques et donc le cycle de manifestations en solidarité à la grève ouvrière à Besançon fait partie d'une mobilisation plus grande.
+
 ## Figure 2: Création graphique linéaire
-Ce graphique linéaire à pour but de visualiser l'évolution entre 1967 et 1978 le nombre de grèves et d'évènements de contestation politique. Nous avons décidé de prendre cette décennie, pour montrer l'influence de Mai 68 sur les manifestations de rue et le retour des grèves dans l'usine à partir de 1971.
+Ce graphique linéaire à pour but de visualiser l'évolution entre 1967 et 1978 du nombre de grèves et d'évènements de contestation politique. Nous avons décidé de prendre cette décennie dans le but de montrer l'influence de Mai 68 sur les manifestations de rue et le retour des grèves dans les usines à partir de 1971.
 
 Nous avons regroupé tous les évènements politiques sur la voie publique et les meetings ensemble pour faire une catégorie "évènements de contestation politique". Cette décision de regrouper dans une même catégorie les meetings et les démonstrations publiques répond à la manière dont nous avons analyser le cycle d'évènements en solidarité à la grève des Lip en Suisse. En effet, nous avons considéré les meetings comme des évènements politiques faisant partie du cycle de manifestations.
 
