@@ -36,7 +36,7 @@ Ensuite, nous avons utilisé cette View pour en créer une autre qui regroupe le
 
 Cette View a été exportée en [fichier CSV](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_75_2011/CSV/analyse_75_2011_forme.csv) qui sera utilisé pour effectuer la première visualisation de données.
 
-## Selection des modalités
+## Sélection des modalités
 Ensuite, nous avons sélectionné les formes d'évènements de protestations qui sont intéressantes pour notre analyse. C'est pourquoi nous avons choisi parmi les 35 modalités de la variable "form", celles qui concernent les évènements sur la voie publique et les meetings. Voici les modalités sélectionnées:
 * demonstration, protest march
 * protest meeting
