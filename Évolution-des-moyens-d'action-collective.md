@@ -25,11 +25,11 @@ Après avoir créé cette View, nous l'avons exportée en [fichier CSV](https://
 
 # Visualisation des données
 
-Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Analyse_moyens_action.ipynb). Tous les codes python ont été réalisé grâce à l'aide de l'IA, ici ChatGPT.
+Le script python qui a servi à créer ces visualisations de données est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/Analyse_moyens_action.ipynb). Tous les codes python ont été réalisés grâce à l'aide de l'IA, ici ChatGPT.
 
 ## Figure 1: Création d'un diagramme à barres de la distribution des moyens d'action par évènement (cycle entier en Suisse)
 
-Ce diagramme à barres à comme but de représenter les moyens d'action utilisés lors des évènements qui du cycle de manifestations qui se sont passés en Suisse. Cela a comme but de démontrer l'évolution des moyens d'actions entre mai et octobre 1973.
+Ce diagramme à barres a comme but de représenter les moyens d'action utilisés lors des évènements du cycle de manifestations. Nous seulement avons sélectionné ceux qui se sont déroulés en Suisse. Ceci dans le but de démontrer l'évolution des moyens d'actions entre mai et octobre 1973.
 ### Script python
     # Filtrer les événements entre mai et juin 1973
     df_filtered = df[(df['date'] >= pd.to_datetime('1973-05-01')) & (df['date'] <= pd.to_datetime('1973-11-30'))]
@@ -111,9 +111,9 @@ Ce diagramme à barres à comme but de représenter les moyens d'action utilisé
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Moyen%20action/moyens_action_cycle.png)
 
 ## Figure 2: Création d'un diagramme à barres de la distribution des moyens d'action par évènement (mai à juin 1973)
-Cette deuxième visualisation a comme but représenter la première partie du cycle de manifestations, qui comprend la phase ascendante et la première phase de zénith du cycle.
+Cette deuxième visualisation a comme but de représenter la première partie du cycle de manifestations, qui comprend la phase ascendante et la première phase de zénith du cycle.
 ### Script python
-Nous avons repris le script de la figure 1. Nous avons seulement changé les bornes chronologiques, fixées de mai à fin juin:
+Nous avons repris le script de la figure 1 et nous avons seulement changé les bornes chronologiques:
 
     # Filtrer les événements entre mai et juin 1973
     df_filtered = df[(df['date'] >= pd.to_datetime('1973-05-01')) & (df['date'] <= pd.to_datetime('1973-06-30'))]
@@ -125,7 +125,7 @@ Nous avons repris le script de la figure 1. Nous avons seulement changé les bor
 ## Figure 3: Création d'un diagramme à barres de la distribution des moyens d'action par évènement (août à octobre 1973)
 Cette troisième visualisation a comme but de représenter la deuxième phase du cycle de manifestations, qui comprend la deuxième phase de zénith et la phase descendante du cycle.
 ### Script python
-Nous avons repris le script de la figure 1. Nous avons seulement changé les bornes chronologiques, fixées de début juillet à fin octobre:
+Nous avons repris le script de la figure 1 et nous avons seulement changé les bornes chronologiques.
 
     df_filtered = df[(df['date'] >= pd.to_datetime('1973-07-01')) & (df['date'] <= pd.to_datetime('1973-11-30'))]
 
