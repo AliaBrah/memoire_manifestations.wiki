@@ -128,10 +128,10 @@ Les évènements sont en bleus et les organisations en saumon. Nous pouvons soul
 
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Visualisation/Analyse%20de%20reseaux/graphe_biparti_E_O.png)
 
-Le graphe biparti, bien qu'il nous informe sur la tendance de l'implication des diverses organisations n'est pas assez précis. C'est pour cela que nous avons créé les deux prochaine figures.
+Le graphe biparti, bien qu'il nous informe sur la tendance de l'implication des diverses organisations n'est pas assez précis. C'est pour cela que nous avons créé les deux prochaines figures.
 
 ## Figure 2: Diagramme à barres inversé du nombre d'évènements où chaque organisation s'est rendue
-Cette visualisation de données a comme but de représenter le nombre d'évènements auxquels se sont rendues chaque organisation ou association.
+Cette visualisation de données a comme but de représenter le nombre d'évènements auxquels se sont rendues chaque organisation.
 
 ### Script python
     import pandas as pd
@@ -214,18 +214,17 @@ Cette visualisation de données a comme but de représenter le nombre d'évènem
 
 Nous pouvons souligner que beaucoup d'organisations ont été présentes à seulement un évènement du cycle de manifestations. C'est pourquoi, nous allons nous concentrer avec la figure suivante sur celles qui se sont rendues à au moins deux évènements.
 
-## Figure 3: Diagramme à barres inversé du nombre d'évènements où chaque organisation s'est rendue (filtré)
-Pour cette visualisation, nous avons décidé de filtrer les organisations et d'additionner celle où la section biennoise du POP et du POP en général sous une seule catégorie.
+## Figure 3: Diagramme à barres inversé du nombre d'évènements où chaque organisation s'est rendue (=<2)
 
 ### Script python
-Pour cette visualisation j'ai ajouté au script de la figure 2 la fusion des deux organisations du POP ensemble:
+Pour cette visualisation nous avons ajouté au script de la figure 2 la fusion des deux organisations du POP ensemble:
 
     # Fusionner les modalités "POP section Bienne" et "Parti ouvrier et populaire (POP)" en une seule organisation
     df['nom'] = df['nom'].replace({
         'POP section Bienne': 'Parti ouvrier et populaire POP',
         'Parti ouvrier et populaire (POP)': 'Parti ouvrier et populaire POP'
     })
-Ensuite j'ai ajouté le filtre qui sélectionne seulement les organisations présentent à au moins deux évènements:
+Ensuite nous avons ajouté le filtre qui sélectionne seulement les organisations présentent à au moins deux évènements:
 
     # Filtrer les organisations qui sont allées à au moins 2 événements
     org_event_count = org_event_count[org_event_count >= 2]
@@ -237,9 +236,9 @@ Cette visualisation est plus pertinente que la précédente, comme nous pouvons 
 
 ## Figure 4: Graphique de dispersion par pays, date et organisation
 
-Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python peut être consulté [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Participation_organisations.ipynb).
+Cette visualisation de données a été créée par Francesco Beretta, qui propose une autre manière de visualiser la distribution des évènements dans le temps et par pays. Le script python est disponible [ici](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/Participation_organisations.ipynb).
 
-Cette visualisation visent à mettre en l'implication la chronologie des organisations lors du cycle de manifestations.
+Cette visualisation vise à mettre en lumière d'une manière chronologique l'implication des organisations.
 
 ### Résultat du code avec les étiquettes des organisations
 ![](https://github.com/AliaBrah/memoire_manifestations/blob/main/analyse_base_cycle/Python/fb_propositions/pictures/evenements_par_organisation_pays_et_date_with_names.jpg)
